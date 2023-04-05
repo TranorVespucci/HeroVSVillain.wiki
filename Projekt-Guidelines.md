@@ -203,4 +203,4 @@ Werte:
 
 # 2. Art Guidelines
 
-Work in Progress!
+Hier könnte ihre Werbung stehen.
