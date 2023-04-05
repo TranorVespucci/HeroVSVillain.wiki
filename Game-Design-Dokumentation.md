@@ -1,19 +1,19 @@
-1. Ideenfindung
+# 1. Ideenfindung
 
-1.1.  Selektierte Idee nach Brainstorming 
-Spielidee
-Setting 
+## 1.1.  Selektierte Idee nach Brainstorming 
+Spielidee: "Heroes VS Villains" ein Social Deduction Shooter im Superhelden Setting
 
-1.2. Ausgearbeitete Idee
+## 1.2. Ausgearbeitete Idee
 
-1.3 Erste Narration 
+## 1.3 Erste Narration 
 
-2. Overview
+# 2. Overview
 
 2.1  Vision Statement 
+Ein Superhelden Shooter im Style von "Among us" in dem Villians mithilfe von Gadgets und Fallen die Helden ausschalten, ohne aufzufliegen. 
 
 2.2  Genre 
-
+Social Deduction, Shooter
 2.3  Erster Eindruck 
 
 3. Lore, World, Environment, Charaktere, Konfliktdarstellung
