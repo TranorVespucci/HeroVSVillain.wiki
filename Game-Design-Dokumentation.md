@@ -24,34 +24,47 @@ Social Deduction, Shooter
 
 2.3  Erster Eindruck 
 
-3. Lore, World, Environment, Charaktere, Konfliktdarstellung
+# 3. Lore, World, Environment, Charaktere, Konfliktdarstellung
 
 3.1 Narrative Darstellung
 Es gibt keine Direkte Narration und Geschichte, diese wird auf verschiedene Art und Weise in Häppchen dem Spieler geliefert.
 Damit Hintergrund Lore, Geschichten und Storys auf diese Art benutzt werden können, muss man sie vorher festlegen und planen.
 Lore wird geschrieben um stellenweise referenziert zu werden und über Zeit erzählt werden.
 
-es ist möglich so mehrere Personen, Fraktionen, Orte und Gegenstände auf Langzeit vor zu bereiten
+Es ist möglich so mehrere Personen, Fraktionen, Orte und Gegenstände auf Langzeit vor zu bereiten
 
 3.2  Lore
+
 3.2.1 Entstehung der Ersten Super Helden
+1762 kommt es in Deutschland Vin C. Violet Vorfall 
+In dem Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch bei dem Großteile des Dorfes unter der Erdmasse zusammen mit dessen Einwohnern verschwanden
+
 3.2.2 Geschichte der Superhelden
+
 3.2.3 Das Auftreten der Helden
+
 3.2.4 Die gegeninitiative der Villains
+
 3.2.5 Aktueller stand
+
 3.2.6 Dinge die Passieren sollen 
 
 3.3  World
 
 3.3.1 Maps 
++Supervillain Hideout
++Shrink Escape
 
 3.4  Environment 
 
 3.5  Charaktere
 
 3.5.1 Superhelden
+
 3.5.2 Supervillains
+
 3.5.3 Helden
+
 3.5.4 Villains
 
  
@@ -113,7 +126,7 @@ Sind alle personen eines Teams ausgeschaltet endet die runde mit dem Sieg der/de
 Wird jemand aus dem eigenem Team versehentlich ausgeschaltet folgen strafen wie langsamere Fortbewegung oder weniger Schaden
 Dies wir über das Leaderboard als "Super Power" angezeigt
 
-4. Gameplay, Mechaniken, Kampf und Interaktionssystem
+# 4. Gameplay, Mechaniken, Kampf und Interaktionssystem
 
 4.1  Gameplay 
 
@@ -131,7 +144,7 @@ Spieler-Mechaniken:
 
 4.5.1  NPC-Stats 
 
-5. Interface Design
+# 5. Interface Design
 
 5.1  Visuelles Interface
 
@@ -139,13 +152,13 @@ Spieler-Mechaniken:
 
 5.3  Audio
 
-6. Level Design
+# 6. Level Design
 
 6.1.  Level-Struktur 
 
 6.2  Gameplay Ansicht mit UI
 
-7. Game Art
+# 7. Game Art
 
 7.1  Art Style
 
@@ -168,7 +181,7 @@ Hier einige Skizzen, welche für das Projekt angefertigt wurden:
 
 7.8  Technical Art Vorgaben 
 
-8. Development Struktur
+# 8. Development Struktur
 
 8.1  Ordnerstruktur 
  
@@ -205,7 +218,7 @@ Werte:
 •	Tastatursteuerung (siehe Tastenbelegung 8.5)
 •	Soundoptionen
 •	Helligkeitsoptionen
-9. Projektpläne
+# 9. Projektpläne
 
 9.1  Definierte Ziele 
 •	Escape-Room Mechanik
