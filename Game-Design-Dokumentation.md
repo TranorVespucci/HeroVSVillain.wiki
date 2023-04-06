@@ -4,8 +4,15 @@
 Spielidee: "Heroes VS Villains" ein Social Deduction Shooter im Superhelden Setting
 
 ## 1.2. Ausgearbeitete Idee
+Die "Helden" sollen herrausfinden wer die Villains unter ihnen sind und entweder bis zum ende der Runde Überleben, ein Map Ziel erfüllen oder den Villains zuvor kommen um zu gewinnen. "Helden" haben im Standart Spielmodus keine Gadgets oder Fähigkeiten und können sich nur mit Waffen die im Level verteilt sind verteidigen.
+"Villains" sind nicht klar erkennbar, sie sollen wie Helden wirken. Was sie von den Helden jedoch abhebt ist die Möglichkeit "Gadgets" zu benutzen. Mit Credits die sie zu Beginn haben, können sie sich Gadgets aus einer Auswahl kaufen die ihnen die Möglichkeit gibt entweder unbemerkt zu handeln oder viele Helden schnell auf einem Schlag auszuschalten. Die Verwendung und das Ausrüsten von Gadgets macht sie jedoch leicht durch Sound und Design erkennbar. Die "Villains" müssen die Helden vor Ablauf der Zeit ausschalten und sie daran hindern ihr Levelziel zu erreichen, um zu gewinnen.
+
+Es gibt immer mehr Helden Als Villains, Villains haben Zugriff auf Gadgtes und Buffs um diesen Nachteil auszugleichen.
 
 ## 1.3 Erste Narration 
+In einer Welt voller Superhelden treten nun Normalos hervor. Inspiriert von ihren Vorbildern treten sie ohne Sinn, Verstand, Recht und Justiz hervor, um Bösewichte zu bekämpfen. Das ist mehr schlecht als recht, sie gehen zu Weit und verursachen schaden und verletzte. Am ende sehen sie sich im Recht, sie sind die guten, die Helden.
+
+Dies schlägt eine Gegenbewegung los. Villains erscheinen die von dritten unterstützt werden. Sie sollen die Helden unterwandern und ausschalten um wieder Ruhe und Frieden zu bringen. Im Kampf gegen ungerechte, Egozentrische Selbstjustiz sind sie die Letzte Hoffnung.
 
 # 2. Overview
 
@@ -14,21 +21,97 @@ Ein Superhelden Shooter im Style von "Among us" in dem Villians mithilfe von Gad
 
 2.2  Genre 
 Social Deduction, Shooter
+
 2.3  Erster Eindruck 
 
 3. Lore, World, Environment, Charaktere, Konfliktdarstellung
 
-3.1  Lore 
+3.1 Narrative Darstellung
+Es gibt keine Direkte Narration und Geschichte, diese wird auf verschiedene Art und Weise in Häppchen dem Spieler geliefert.
+Damit Hintergrund Lore, Geschichten und Storys auf diese Art benutzt werden können, muss man sie vorher festlegen und planen.
+Lore wird geschrieben um stellenweise referenziert zu werden und über Zeit erzählt werden.
 
-3.2  World 
+es ist möglich so mehrere Personen, Fraktionen, Orte und Gegenstände auf Langzeit vor zu bereiten
 
-3.3  Environment 
+3.2  Lore
+3.2.1 Entstehung der Ersten Super Helden
+3.2.2 Geschichte der Superhelden
+3.2.3 Das Auftreten der Helden
+3.2.4 Die gegeninitiative der Villains
+3.2.5 Aktueller stand
+3.2.6 Dinge die Passieren sollen 
 
-3.4  Charaktere 
+3.3  World
 
-3.4.1  Spielercharakter
+3.3.1 Maps 
 
-3.5  Ziel-Konfliktdarstellung
+3.4  Environment 
+
+3.5  Charaktere
+
+3.5.1 Superhelden
+3.5.2 Supervillains
+3.5.3 Helden
+3.5.4 Villains
+
+ 
+3.5.5 Spieler Accessoires und Skins
+Alle Spielercharaktere haben den selben "Body Type" um Anpassungsmöglichkeiten zu vereinfachen. Jeder Spieler kann alle freigeschalteten Accessoires frei kombinierbar ausrüsten. Sie sollten das Gameplay nie zu Gunsten des Spielers verändern und ihn beispielsweise schwerer erkennbar machen. Accessoires die dem Spieler Nachteile geben, wie Größere Hitboxen oder leichtere Erkennbarkeit sind erlaubt, da dies zur Dynamik eines Party Games passt.
+
+Accessoires können in folgender Excel eingesehen werden:
+Accessoires decken Folgende Bereiche ab:
+
+Skin Sets (Ganzer Charakter)
+Kopf Ausrüstung
+Linke und rechte Schulter
+Taschen und Accessoires an den
+Linker und rechter Arm
+Taschen und Accessoires an den Armen
+(Linke und rechte Hand)
+Beine
+Taschen und Accessoires an den Beinen
+Schuhe
+Rucksack
+
+Standard Waffen Skins
+Standard Waffen Gadgets
+
+Gadget Skins
+Gadget Icons Im Shop passen sich an den Gadget Skin an
+
+
+3.5.6  Spieler Rollen
+
+Hero: Die Helden haben keine Zugriff auf Gadgets oder Buffs. Helden Können sich nur mit Waffen die sie vom Boden aufheben verteidigen, dies gilt ebenfalls für fallengelassene Waffen und Gadgets der Villains. Helden gewinnen wenn zum ablaufen der Zeit auch nur ein Held lebt, wenn sie das Map Ziel erfüllen oder den Villains zuvor kommen und sie vorher ausschalten. Ein Held gibt beim Besiegen einen (1) Credit
+
+Villain: Villains haben Zugriff auf Villain Gadgets und Buffs aus ihrem Shop. Diese werden durch Credits gekauft die sie zum Start der Runde haben oder durch das besiegen von Gegner erhalten. Villains müssen zum Start der Runde Waffen suchen um sich zu verteidigen und können fallengelassenen Waffen und Ausrüstung aufheben. Villains gewinnen wenn sie die Helden dabei hindern können ihr Map Ziel zu erreichen und sie vorher Ausschalten ohne selbst ausgeschaltet zu werden. Hierbei haben sie den Vorteil das niemand zu Beginn weiß wer ein Villain ist und sie sich als Helden ausgeben. Es ist also auch Möglich als Villain andere Spieler durch geschicktes handeln in die Irre zu Führen und gegeneinander aus zu spielen.
+
+Superhero: Gehört zu den Helden, hat jedoch zugriff auf den Superhelden Shop und kann wie der Villain Gadgets und Buffs Kaufen. Der Superheld ist für alle Spieler durch ein Transparentes Icon klar erkennbar. Was ihn zum Schutzort für Helden und Zielscheibe für Villains macht. Der Superheld muss zu beginn der Runde Waffen suchen. Der Superheld hat zu beginn der Runde Credits für den Shop und bekommt einen Credit wenn er eine Villain selbst erledigt und alle nicht verwendeten Credits die der Villain bei sich hatte, sobald er untersucht wurde. Der Superheld gewinnt auf die Selbe Art wie der Held
+
+Antiheld:
+
+Sidekick:
+
+Alltagsheld:
+
+Super-Agent:
+
+3.6  Ziel-Konfliktdarstellung
+
+Ziel des Spiels ist es über das andere Team zu Triumphieren
+Dies kann auf verschiedene Wege erreicht werden
+Ein Ziel erfüllen (Optional)
+Die Andere Partei ausschalten
+bis zum Rundenende (Ablaufen des Timers) überleben
+
+Der Timer und das Ziel erfüllen den Zweck Druck auf die Villains aufzubauen und sie dazu zu bringen zu handeln
+
+Das erfüllen des Zieles macht die Helden unachtsam und bietet Möglichkeiten für den Villain diese als Ablenkung zu nutzen. Abschließen bringt jedoch den Sieg und ist zu beginn der Runde Sicherer für den Spieler. Im späteren verlauf handeln Villains panischer und Spontaner wegen des Zeitdruckes, Gefährlich für die Helden, macht aber auch Villains leichter zu erkennen.
+
+Sind alle personen eines Teams ausgeschaltet endet die runde mit dem Sieg der/des letzten überlebenden
+
+Wird jemand aus dem eigenem Team versehentlich ausgeschaltet folgen strafen wie langsamere Fortbewegung oder weniger Schaden
+Dies wir über das Leaderboard als "Super Power" angezeigt
 
 4. Gameplay, Mechaniken, Kampf und Interaktionssystem
 
