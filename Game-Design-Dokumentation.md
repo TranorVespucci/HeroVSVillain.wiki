@@ -159,6 +159,7 @@ Spieler-Mechaniken:
 
 Der Spieler kann mit E Waffen aufheben und Türen/ Objekte aktivieren.
 Der Spieler kann Gewisse Items aufheben und Transportieren, dafür muss er die "Hände" ausrüsten und "LMB" drücken. Im anschluss kann der Spieler durch das Drücken von "RMB" den Gegenstand fallen lassen und mit "LMB" den Gegenstand werfen
+Man kann die Leiche eines Spielers mit E untersuchen und dessen Rolle und Todesursache einsehen.
 
 4.5  Kampfsystem 
 
@@ -167,7 +168,6 @@ Das Gunplay ist aus der Egoperspektive, kann aber durch die ausgewählte Waffe a
 Waffen haben ein Magazin und müssen nachgeladen werden.
 Es gibt auch Nahkampfwaffen, eine ist als Standart immer ausgerüstet und hat für alle Spieler die selben Eigenschaften
 Man kann mit dem "RMB" bei ausgerüsteter Nahkampfwaffe Spieler Schubsen
-Man kann die Leiche eines Spielers mit E untersuchen und dessen Rolle und Todesursache einsehen.
 
 Die details zu den Waffen und deren Eigenschaften sind unter dieser Excel Tabelle zu finden:
 
@@ -239,6 +239,20 @@ Super-Agent:
 4.8 Shopsystem
 
 Verschiedene Rollen haben ihren eigenen Gadget Shop. Im Gadgetshop können sich diese Spieler Vorteile in Form von Waffen, Ausrüstung und Buffs erkaufen.
+
+4.9 Gadgets
+
+Sind unter folgender Excel einzusehen:
+
+Gadget Kategorien:
+
+Powerwaffen: Starke Waffen mit viel Feuerkraft oder ähnlichen Eigenschaften wie hohe Feuerrate, Sprengschaden, etc...
+
+Fortbewegung: Werkzeuge zur Fortbewegung wie Teleportation, Greifhaken, etc...
+
+Gadget: Tools welche anderweitig Funktionen haben wie Unsichtbarkeit, Skin tausch, etc...
+
+Buffs: Powerups für mehr Schaden, Geschwindigkeit, etc...
 
 # 5. Interface Design
 
