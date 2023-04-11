@@ -345,6 +345,10 @@ Villains Strike: Große Expansionen, diese Bieten neben Kosmetische Inhalte Waff
 
 Zum Realese der Großen Expansionen Sind die Karten, Waffen, Gadgets und ersten 5 Level des Passes in Form eines Events für 2 Wochen Kostenlos.
 
+Jeder Pass Folgt einem Thema 
+Bei Lizenzgewinnung kann es zu seperaten erweiterungen kommen welche an andere Inteletual Propertys gebunden sind.
+Zum Beispiel: Marvel, DC, The Bois, Kick Ass, Rick and Morty, Halo, etc...
+
 Im Anschluss haben nur Käufer der Inhalte Zugriff auf diese.
 Mit einer Ausnahme: Nur der Host der Runde braucht spielverändernde Inhalte, alle Mitspieler können während dieses Spiels diese nutzen, um ein ge balancentes Spiel zu gewährleisten. Ausgenommen sind nur Kosmetische Gegenstände.
 
