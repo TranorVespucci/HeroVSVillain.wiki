@@ -281,9 +281,9 @@ Einige Maps haben spezielle Interaktionsmöglichkeiten die die Fortbewegungsmög
 
 Jump pads: Springe weiter/höher und erhalte keinen Fallschaden bei der Landung
 Anti Gravitations: Aufzug: Lässt den Spieler hoch oder runter schweben
-Wall run spot: Man legt eine kurze Entfernung mithilfe eines Wallruns zurück
+Wall run spot: Man legt eine kurze Entfernung mithilfe eines Wall Runs zurück
 Rutsch seil: Man rutscht gerade ein Seil von Punkt zu punkt
-Drei Punkt Landungspad: Man landet in der drei Punkt Landung auf diesem Pad ohne fallshaden zu bekommen
+Drei Punkt Landungspad: Man landet in der drei Punkt Landung auf diesem Pad ohne fallschaden zu bekommen
 
 # 5. Interface Design
 
