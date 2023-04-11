@@ -135,7 +135,7 @@ Dies wird über das Leaderboard als "Super Power" angezeigt
 
 ## 4.1  Gameplay 
 
-Die Steuerung ist unter dieser Excel zu finden:
+Die Steuerung ist unter dieser Excel zu finden: https://srhk-my.sharepoint.com/:x:/r/personal/11016363_stud_hochschule-heidelberg_de/_layouts/15/Doc.aspx?sourcedoc=%7BE52B679C-7B65-45C2-84F6-44C1ECEDB10F%7D&file=Heros%20VS%20Villains%20Controll%20Layout.xlsx&action=default&mobileredirect=true
 
 ### 4.1.1 Core Game Loop
 
@@ -165,6 +165,7 @@ Spieler-Mechaniken:
 Der Spieler kann mit E Waffen aufheben und Türen/ Objekte aktivieren.
 Der Spieler kann Gewisse Items aufheben und Transportieren, dafür muss er die "Hände" ausrüsten und "LMB" drücken. Im anschluss kann der Spieler durch das Drücken von "RMB" den Gegenstand fallen lassen und mit "LMB" den Gegenstand werfen
 Man kann die Leiche eines Spielers mit E untersuchen und dessen Rolle und Todesursache einsehen.
+Einige Rollen können Fallen die auf der Map verteilt sind mit "E" aktivieren
 
 ## 4.5  Kampfsystem 
 
@@ -211,6 +212,7 @@ Spawn mit Waffen: Nein
 Können Waffen aufheben: Ja
 Credits bei Abschuss: 1
 Credits bei Identifikation: 0
+Zugriff auf Fallen: Nein
 Sieg durch Map Goal: Ja
 Sieg durch Timeout: Ja
 Sieg durch ausschalten des anderen Teams: Ja
@@ -224,6 +226,7 @@ Spawn mit Waffen: Nein
 Können Waffen aufheben: Ja
 Credits bei Abschuss: 1
 Credits bei Identifikation: Alle übrigen
+Zugriff auf fallen: Ja
 Sieg durch Map Goal: Nein
 Sieg durch Timeout: Nein
 Sieg durch ausschalten des anderen Teams: Ja
@@ -237,6 +240,7 @@ Spawn mit Waffen: Nein
 Können Waffen aufheben: Ja
 Credits bei Abschuss: 1
 Credits bei Identifikation: Alle übrigen
+Zugriff auf Fallen: Nein
 Sieg durch Map Goal: Ja
 Sieg durch Timeout: Ja
 Sieg durch ausschalten des anderen Teams: Ja
@@ -251,9 +255,9 @@ Super-Agent:
 
 ## 4.8 Shopsystem
 
-Verschiedene Rollen haben ihren eigenen Gadget Shop. Im Gadgetshop können sich diese Spieler Vorteile in Form von Waffen, Ausrüstung und Buffs erkaufen.
+Verschiedene Rollen haben ihren eigenen Gadget Shop. Im Gadget Shop können sich diese Spieler Vorteile in Form von Waffen, Ausrüstung und Buffs erkaufen.
 
-## 4.9 Gadgets
+## 4.9-1 Gadgets
 
 Sind unter folgender Excel einzusehen:
 
@@ -267,6 +271,20 @@ Gadget: Tools welche anderweitig Funktionen haben wie Unsichtbarkeit, Skin tausc
 
 Buffs: Powerups für mehr Schaden, Geschwindigkeit, etc...
 
+## 4.9-2 Fallen 
+
+Auf den Maps gibt es Diverse Fallen die von den Villains genutzt werden können. Sie können sie aus der Entfernung durch "E" aktivieren indem sie das nur für sie einsehbare Icon anvisieren und aktivieren.
+Die Art der Falle ist Map abhängig und kostet je nach Falle unterschiedlich viel.
+
+## 4.9-3 Superspots
+Einige Maps haben spezielle Interaktionsmöglichkeiten die die Fortbewegungsmöglichkeiten des Spielers beeinflussen:
+
+Jump pads: Springe weiter/höher und erhalte keinen Fallschaden bei der Landung
+Anti Gravitations: Aufzug: Lässt den Spieler hoch oder runter schweben
+Wall run spot: Man legt eine kurze Entfernung mithilfe eines Wallruns zurück
+Rutsch seil: Man rutscht gerade ein Seil von Punkt zu punkt
+Drei Punkt Landungspad: Man landet in der drei Punkt Landung auf diesem Pad ohne fallshaden zu bekommen
+
 # 5. Interface Design
 
 ## 5.1  Visuelles Interface
@@ -278,7 +296,7 @@ Der Übergang im Hauptmenü zu den Untermenüs soll an Persona 5 erinnern. Wähl
 Menüpunkte haben folgende Darstellung:
 Hauptmenü: Der Spielercharakter springt ins Bild auf das Dach eines Hochhauses und nimmt eine Heroische Pose ein, Das Logo wird groß oben eingeblendet und in der Mitte des Bildschirmes blinkt "Press any button to start"
 
-Startmenü: Wurde Start gedrückt dreht sich die Kamera um den Charakter, man sieht ihn von hinten auf weiterer entfernung, man sieht die Skyline der Stadt. Im Vordergrund ist eine Reklame auf der nun Navigiert wird zwischen:
+Startmenü: Wurde Start gedrückt dreht sich die Kamera um den Charakter, man sieht ihn von hinten auf weiterer Entfernung, man sieht die Skyline der Stadt. Im Vordergrund ist eine Reklame auf der nun Navigiert wird zwischen:
 
 Spiel Starten
 
@@ -308,42 +326,93 @@ Der Charakter fällt vom Dach, Bildschirm wird schwarz.
 
 ## 5.3  Audio
 
-# 6. Level Design
+# 6. Live Service 
 
-## 6.1.  Level-Struktur 
+Heros VS Villains ist ein live Service game. Es lebt durch kontinuierliche Updates, Microtransaktionen und Fortschritt durch frei Schaltungen und Achievements. 
 
-## 6.2  Gameplay Ansicht mit UI
+## 6.1 Unlocksystem
+Der Spieler hat einen Super Level an dem sein Account gebunden ist. Dieser wird erhöht indem er "Superkraft" (experience points) sammelt. Dieser geht bis Level 50. Mit jedem Level bekommt der Spieler Ausrüstung mit denen er sein Profil und Charakter anpassen kann. Tägliche und Wöchentliche Missionen geben dem Spieler einen Schub im Fortschritt, für gespielte Runden gibt es wenig "Superkraft" Diese ersten 50 Level dienen als erste Season. Jeder Gekaufte Season pass soll dem Spieler 50 neue Level mit neuen Inhalten geben.
 
-# 7. Game Art
+## 6.2 Achievements
+Der Spieler hat Herausforderungen mit festen Vorgaben. Mit dem erfüllen von diesen aufgaben und deren Zwischenschritten schaltet man Anpassungsmöglichkeiten frei. Weitere kommen mit späteren Updates hinzu
 
-## 7.1  Art Style
+## 6.3 Seasonpass
+Es gibt 2 Arten von Erweiterungen
 
-## 7.2  Schrift
+Heros Call: Kleine Expansionen die nur mit Kosmetischen Inhalten gefüllt sind, sie erscheinen in Abständen von 90 Tagen und geben dem Spieler neue freischaltbare Inhalte bei leveln des Passes
 
-## 7.3  Game Assets
+Villains Strike: Große Expansionen, diese Bieten neben Kosmetische Inhalte Waffen/Gadgets, neue Maps und neue (Gratis für alle) Spielmodi.
 
-## 7.4  Animation
+Zum Realese der Großen Expansionen Sind die Karten, Waffen, Gadgets und ersten 5 Level des Passes in Form eines Events für 2 Wochen Kostenlos.
 
-### 7.4.1 Charaktere
+Im Anschluss haben nur Käufer der Inhalte Zugriff auf diese.
+Mit einer Ausnahme: Nur der Host der Runde braucht spielverändernde Inhalte, alle Mitspieler können während dieses Spiels diese nutzen, um ein ge balancentes Spiel zu gewährleisten. Ausgenommen sind nur Kosmetische Gegenstände.
 
-### 7.4.2 Props
+## 6.4 Spielmodi
+Neue Spielmodi sollen sich sehr nah an das Grundgerüst von Heros Versus Villains halten und mit möglichst wenig aufwand umgesetzt werden können.
+Neue potentielle Spielmodi:
 
-## 7.5  Skizzen 
+Prop Hunt:
+Man nimmt als versteckter die Form eines Props an und versteckt sich im Level
+Die Sucher müssen die finden und abschießen, dafür steht ihnen eine auswahl von Waffen zur Verfügung
+
+Hide n Seek:
+Als versteckter kann man sich in ausgewählte props und stellen verstecken das man durch diese nun clippen kann, es gibt diverse Teleporter auf der Map die einen Transportieren. Sprinten ist nicht möglich
+
+Als sucher hat man nur eine Nahkampfwaffe und muss sein Ziel abschlagen um zu gewinnen. Sprinten ist nicht möglich
+
+Team Deathmatch:
+Map Controll based TDM, Power Waffen und Upgrades spawnen in vorherbestimmten Intervallen, wer diese Kontrolliert kann die Map zu seinen gunsten Kontrollieren und den Match verlauf bestimmen. Normale Waffen haben feste Spawnpunkte, jeder startet mit dem selben Waffen. welches Team zuerst 50 Punkte hat gewinnt.
+
+Capture the Flag:
+Team Deathmatch mit dem Ziel die Flagge des Gegners in die eigene Base zu bringen und den Feind daran hindern dies ebenfalls zu tun, man gewinnt durch so erzielte Punkte/ mehr Punkte nach Timeout.
+
+Super Team Deathmatch:
+Team Deathmatch aber man wählt feste Charaktere wie in Team Fortress oder Overwatch
+
+Cowabunga Modus:
+Team Deathmatch nur spawnt man mit zufälligen Waffen aus dem gesamten Shop Pool 
+
+
+Trainings Parkour:
+Verschiedene Schwing und Jump n run Parkours mit un ohne Gadget/Buffs
+
+# 7. Level Design
+
+## 7.1.  Level-Struktur 
+
+## 7.2  Gameplay Ansicht mit UI
+
+# 8. Game Art
+
+## 8.1  Art Style
+
+## 8.2  Schrift
+
+## 8.3  Game Assets
+
+## 8.4  Animation
+
+### 8.4.1 Charaktere
+
+### 8.4.2 Props
+
+## 8.5  Skizzen 
 Hier einige Skizzen, welche für das Projekt angefertigt wurden:
 
-## 7.6  Farbpalette 
+## 8.6  Farbpalette 
 
-## 7.7  Moodboards 
+## 8.7  Moodboards 
 
-## 7.8  Technical Art Vorgaben 
+## 8.8  Technical Art Vorgaben 
 
-# 8. Development Struktur
+# 9. Development Struktur
 
-## 8.1  Ordnerstruktur 
+## 9.1  Ordnerstruktur 
  
 Ordnerstruktur Github
  
-## 8.2  Namenskonvektion Dateien 
+## 9.2  Namenskonvektion Dateien 
  
 Dateinamen Vorgabe
  
@@ -352,7 +421,7 @@ Beispiel:
 •	Blueprint einer Animation: BP_Anim_[Name des Animation Blueprints]
 •	Blueprint eines Partikelsystems: BP_PS_[Name des Partikel Blueprints]
 
-## 8.3  Namenskonvektion der Attribute 
+## 9.3  Namenskonvektion der Attribute 
 Attribute innerhalb von Blueprints sollen immer groß geschrieben werden. Falls es sich um ein Boolean handelt, sollen die mit mit einem "Is" und einem Fragezeichen am Ende geschrieben werden.
 Beispiel:
 Actors:
@@ -365,18 +434,18 @@ Werte:
 •	Direction
 •	Speed
 
-## 8.4  Menüstrukturierung 
+## 9.4  Menüstrukturierung 
 
-## 8.5  Tastenbelegung
+## 9.5  Tastenbelegung
  
-## 8.6 Technische Vorgaben
+## 9.6 Technische Vorgaben
 •	Auflösung: Vollbild Full HD (1920x1080)
 •	Tastatursteuerung (siehe Tastenbelegung 8.5)
 •	Soundoptionen
 •	Helligkeitsoptionen
-# 9. Projektpläne
+# 10. Projektpläne
 
-## 9.1  Definierte Ziele 
+## 10.1  Definierte Ziele 
 •	Escape-Room Mechanik
 •	Puppenhaus Räume 
 •	Puppen als Enemys
@@ -385,18 +454,18 @@ Werte:
 •	Game Over bei drei berührungen durch eine Puppe
 •	Interaktion durch das aufheben von Schlüsseln
 •	Keine Interaktion mit Puppen möglich
-## 9.2  Terminplan 
+## 10.2  Terminplan 
  
 Termine
  
-## 9.3 Level Plan 
+## 10.3 Level Plan 
  
 Level Abarbeitung
  
-## 9.4  Projektteilzielplan 
+## 10.4  Projektteilzielplan 
  
  
-## 9.5  Projektstrukturplan 
+## 10.5  Projektstrukturplan 
  
 Strukturplan
  
