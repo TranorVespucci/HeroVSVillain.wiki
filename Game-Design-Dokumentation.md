@@ -176,13 +176,21 @@ Die details zu den Waffen und deren Eigenschaften sind unter dieser Excel Tabell
 Slots des Spielers welche mit Waffen und Gegenständen ausgerüstet werden können, Ist nichts im Inventar (Bei Spawn zum Beispiel) sind automatisch nur die Hände ausgerüstet. Der Spieler kann durch das drüber laufen Waffen in ihre Slots bekommen oder direkt durch das Drücken von E ausrüsten/ austauschen
 
 Slot 1: Handfeuerwaffen
+
 Slot 2: Gewehre
+
 Slot 3: Nahkampf
+
 Slot 4: Granate
+
 Slot 5: Gadget 1
+
 Slot 6: Gadget 2
+
 Slot 7: Gadget 3
+
 Slot 8: Gadget 4
+
 Slot 9: Hände
 
 4.7 Rollen
@@ -259,6 +267,39 @@ Buffs: Powerups für mehr Schaden, Geschwindigkeit, etc...
 5.1  Visuelles Interface
 
 5.2  Steuerungsinterface 
+
+Der Übergang im Hauptmenü zu den Untermenüs soll an Persona 5 erinnern. Wählt man einen Unterreiter bewegt sich die Kamera in eine andere Perspektive, das Menü wird wie eine Szene gewechselt, im Anschluss werden Menüs immersiv angezeigt
+
+Menüpunkte haben folgende Darstellung:
+Hauptmenü: Der Spielercharakter springt ins Bild auf das Dach eines Hochhauses und nimmt eine Heroische Pose ein, Das Logo wird groß oben eingeblendet und in der Mitte des Bildschirmes blinkt "Press any button to start"
+
+Startmenü: Wurde Start gedrückt dreht sich die Kamera um den Charakter, man sieht ihn von hinten auf weiterer entfernung, man sieht die Skyline der Stadt. Im Vordergrund ist eine Reklame auf der nun Navigiert wird zwischen:
+
+Spiel Starten
+
+Hideout
+
+Optionen
+
+Credits
+
+Spiel beenden
+
+Spiel Starten: 
+Der Charakter springt auf einen Zug die Kamera folgt und schwängt um ihn rum, auf dessen Seite wird die Lobby gesucht/gestartet
+
+Hideout: 
+Die Kamera wandert den Wolkenkratzer Hinab und verschwindet unter dem Gullideckel im Abwasser Kanal. Das Hideout Menü wird geladen.
+Verlässt der Spieler den Hideout, Springt er nach oben, die Kamera folgt durch den Gullideckel und fährt Richtung Startmenü
+
+Optionen:
+Kamera Fährt auf eine Baustellemit Blick auf einem Plan an dem die Optionen angezeigt werden, selbe kamerafahrt zurück beim verlassen
+
+Credits:
+Kamera fährt zu einem Open air Autokino, auf der Leihenwand werden die Credits angezeigt. Selbe Kamerafahrt rückwerts beim verlassen der Credits
+
+Spielverlassen:
+Der Charakter fällt vom Dach, Bildschirm wird schwarz.
 
 5.3  Audio
 
