@@ -52,7 +52,9 @@ In dem Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch b
 3.3  World
 
 3.3.1 Maps 
+
 +Supervillain Hideout
+
 +Shrink Escape
 
 3.4  Environment 
@@ -113,8 +115,11 @@ Super-Agent:
 
 Ziel des Spiels ist es über das andere Team zu Triumphieren
 Dies kann auf verschiedene Wege erreicht werden
+
 Ein Ziel erfüllen (Optional)
+
 Die Andere Partei ausschalten
+
 Bis zum Rundenende (Ablaufen des Timers) überleben
 
 Der Timer und das Ziel erfüllen den Zweck Druck auf die Villains aufzubauen und sie dazu zu bringen zu handeln
