@@ -115,7 +115,7 @@ Ziel des Spiels ist es über das andere Team zu Triumphieren
 Dies kann auf verschiedene Wege erreicht werden
 Ein Ziel erfüllen (Optional)
 Die Andere Partei ausschalten
-bis zum Rundenende (Ablaufen des Timers) überleben
+Bis zum Rundenende (Ablaufen des Timers) überleben
 
 Der Timer und das Ziel erfüllen den Zweck Druck auf die Villains aufzubauen und sie dazu zu bringen zu handeln
 
@@ -124,25 +124,121 @@ Das erfüllen des Zieles macht die Helden unachtsam und bietet Möglichkeiten f�
 Sind alle personen eines Teams ausgeschaltet endet die runde mit dem Sieg der/des letzten überlebenden
 
 Wird jemand aus dem eigenem Team versehentlich ausgeschaltet folgen strafen wie langsamere Fortbewegung oder weniger Schaden
-Dies wir über das Leaderboard als "Super Power" angezeigt
+Dies wird über das Leaderboard als "Super Power" angezeigt
 
 # 4. Gameplay, Mechaniken, Kampf und Interaktionssystem
 
 4.1  Gameplay 
 
-Core Game Loop:
+Die Steuerung ist unter dieser Excel zu finden:
+
+4.1.1 Core Game Loop
+
+![Art Piepline (3)](https://user-images.githubusercontent.com/100286052/231098682-1b13d848-a43e-480f-b003-2671b6a1016d.png)
  
 4.2 Gameplay ausgeschrieben 
 
+Die Spieler Spawnen Map abhängig auf zufällig festgelegten Orten oder in einem Spawnberreich ohne Bewaffnung. Zu beginn läuft ein Timer für eine Kurze Vorbereitungsphase. Die Spieler sollen zuerst die Map erkunden, Waffen die sowohl zufällig als auch an festgelegten Orten Spawnen suchen und sich positionieren. Nach Ablauf des Timers werden den Spielern rollen zugewiesen. Nun müssen die Villains die Helden möglichst unbemerkt ausschalten, hierzu können sie Gadgets aus ihrem Store Kaufen. Gadgets kosten Credits, welche man vom Besiegen von Feinden erhält. Die Helden versuchen den Villains zuvor zu kommen indem sie sie identifizieren und ausschalten. Alternativ können Helden ein Map Ziel erfüllen um zu siegen.
+
+Auf den Maps sind außerdem durch Rätsel Secrets versteckt, welche den Spielern Achievements und Unlocks ermöglichen sowie Einsicht in Lore. Lore kann man auch durch Item Beschreibungen erfahren.
+
 4.3  Mechaniken 
 
+4.3.1 Phasen
+
+Vorbereitung: Die Spieler Spawnen ohne Waffen und haben 20 Sekunden um sich auszurüsten und zu Positionieren. Sollten sie vor Rundenbeginn durch Fallschaden sterben Spawnen sie am Ende der Vorbereitungsphase erneut. In der Vorbereitungsphase bekommt kein Spieler Schaden durch Schusswaffen. Am Ende der Vorbereitungsphase werden den Spielern Ihre Rollen zugeteilt
+
+Spielphase: Den Spielern wurden die Rollen zugeteilt und das Spiel beginnt bis eines der Teams gewinnt. Eine Runde dauert 4 Minuten, jeder getöteter Held addiert 1 Minute zu dem Timer. 
+
+Endphase: Es wird im Endscreen für 5 Sekunden gezeigt welches Team gewonnen hat, im Anschluss wird das Leaderboard und dessen Veränderungen für 10 Sekunden gezeigt angezeigt. Im Anschluss geht es zurück zur Vorbereitungsphase.
+
+Spielende: Nach 5 Runden wird im Anschluss zum Endscreen die Platzierung der besten 3 Spielern mit ihren Charakteren gezeigt und das Spiel geht zurück zum Hauptmenü.
 Spieler-Mechaniken:
 
 4.4  Interaktionssystem 
 
+Der Spieler kann mit E Waffen aufheben und Türen/ Objekte aktivieren.
+Der Spieler kann Gewisse Items aufheben und Transportieren, dafür muss er die "Hände" ausrüsten und "LMB" drücken. Im anschluss kann der Spieler durch das Drücken von "RMB" den Gegenstand fallen lassen und mit "LMB" den Gegenstand werfen
+
 4.5  Kampfsystem 
 
-4.5.1  NPC-Stats 
+Die Spieler kämpfen wie in einem "Map Controll" basiertem Shooter gegeneinander.
+Das Gunplay ist aus der Egoperspektive, kann aber durch die ausgewählte Waffe auch verändert werden.
+Waffen haben ein Magazin und müssen nachgeladen werden.
+Es gibt auch Nahkampfwaffen, eine ist als Standart immer ausgerüstet und hat für alle Spieler die selben Eigenschaften
+Man kann mit dem "RMB" bei ausgerüsteter Nahkampfwaffe Spieler Schubsen
+Man kann die Leiche eines Spielers mit E untersuchen und dessen Rolle und Todesursache einsehen.
+
+Die details zu den Waffen und deren Eigenschaften sind unter dieser Excel Tabelle zu finden:
+
+4.6  Slots
+
+Slots des Spielers welche mit Waffen und Gegenständen ausgerüstet werden können, Ist nichts im Inventar (Bei Spawn zum Beispiel) sind automatisch nur die Hände ausgerüstet. Der Spieler kann durch das drüber laufen Waffen in ihre Slots bekommen oder direkt durch das Drücken von E ausrüsten/ austauschen
+
+Slot 1: Handfeuerwaffen
+Slot 2: Gewehre
+Slot 3: Nahkampf
+Slot 4: Granate
+Slot 5: Gadget 1
+Slot 6: Gadget 2
+Slot 7: Gadget 3
+Slot 8: Gadget 4
+Slot 9: Hände
+
+4.7 Rollen
+
+Ist unter dem Punkt "3.5.6  Spieler Rollen" textuell weiter einlesbar. Hier folgen relevante Stats:
+
+Hero: 
+Haben Credits: Nein
+Start Credits: 0
+Zugriff auf Shop: Nein
+Können Gadgets aufheben: Ja
+Spawn mit Waffen: Nein
+Können Waffen aufheben: Ja
+Credits bei Abschuss: 1
+Credits bei Identifikation: 0
+Sieg durch Map Goal: Ja
+Sieg durch Timeout: Ja
+Sieg durch ausschalten des anderen Teams: Ja
+
+Villain: 
+Haben Credits: Ja
+Start Credits: 6
+Zugriff auf Shop: Villain-shop
+Können Gadgets aufheben: Ja
+Spawn mit Waffen: Nein
+Können Waffen aufheben: Ja
+Credits bei Abschuss: 1
+Credits bei Identifikation: Alle übrigen
+Sieg durch Map Goal: Nein
+Sieg durch Timeout: Nein
+Sieg durch ausschalten des anderen Teams: Ja
+
+Superhero: 
+Haben Credits: Ja
+Start Credits: 3
+Zugriff auf Shop: Superhero-shop 
+Können Gadgets aufheben: Ja
+Spawn mit Waffen: Nein
+Können Waffen aufheben: Ja
+Credits bei Abschuss: 1
+Credits bei Identifikation: Alle übrigen
+Sieg durch Map Goal: Ja
+Sieg durch Timeout: Ja
+Sieg durch ausschalten des anderen Teams: Ja
+
+Antiheld:
+
+Sidekick:
+
+Alltagsheld:
+
+Super-Agent:
+
+4.8 Shopsystem
+
+Verschiedene Rollen haben ihren eigenen Gadget Shop. Im Gadgetshop können sich diese Spieler Vorteile in Form von Waffen, Ausrüstung und Buffs erkaufen.
 
 # 5. Interface Design
 
