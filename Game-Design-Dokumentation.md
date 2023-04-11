@@ -16,61 +16,61 @@ Dies schlägt eine Gegenbewegung los. Villains erscheinen die von dritten unters
 
 # 2. Overview
 
-2.1  Vision Statement 
+## 2.1  Vision Statement 
 Ein Superhelden Shooter im Style von "Among us" in dem Villians mithilfe von Gadgets und Fallen die Helden ausschalten, ohne aufzufliegen. 
 
-2.2  Genre 
+## 2.2  Genre 
 Social Deduction, Shooter
 
-2.3  Erster Eindruck 
+## 2.3  Erster Eindruck 
 
 # 3. Lore, World, Environment, Charaktere, Konfliktdarstellung
 
-3.1 Narrative Darstellung
+## 3.1 Narrative Darstellung
 Es gibt keine Direkte Narration und Geschichte, diese wird auf verschiedene Art und Weise in Häppchen dem Spieler geliefert.
 Damit Hintergrund Lore, Geschichten und Storys auf diese Art benutzt werden können, muss man sie vorher festlegen und planen.
 Lore wird geschrieben um stellenweise referenziert zu werden und über Zeit erzählt werden.
 
 Es ist möglich so mehrere Personen, Fraktionen, Orte und Gegenstände auf Langzeit vor zu bereiten
 
-3.2  Lore
+## 3.2  Lore
 
 3.2.1 Entstehung der Ersten Super Helden
 1762 kommt es in Deutschland Vin C. Violet Vorfall 
 In dem Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch bei dem Großteile des Dorfes unter der Erdmasse zusammen mit dessen Einwohnern verschwanden
 
-3.2.2 Geschichte der Superhelden
+### 3.2.2 Geschichte der Superhelden
 
-3.2.3 Das Auftreten der Helden
+### 3.2.3 Das Auftreten der Helden
 
-3.2.4 Die gegeninitiative der Villains
+### 3.2.4 Die gegeninitiative der Villains
 
-3.2.5 Aktueller stand
+### 3.2.5 Aktueller stand
 
-3.2.6 Dinge die Passieren sollen 
+### 3.2.6 Dinge die Passieren sollen 
 
-3.3  World
+## 3.3  World
 
-3.3.1 Maps 
+### 3.3.1 Maps 
 
 +Supervillain Hideout
 
 +Shrink Escape
 
-3.4  Environment 
+## 3.4  Environment 
 
-3.5  Charaktere
+## 3.5  Charaktere
 
-3.5.1 Superhelden
+### 3.5.1 Superhelden
 
-3.5.2 Supervillains
+### 3.5.2 Supervillains
 
-3.5.3 Helden
+### 3.5.3 Helden
 
-3.5.4 Villains
+### 3.5.4 Villains
 
  
-3.5.5 Spieler Accessoires und Skins
+### 3.5.5 Spieler Accessoires und Skins
 Alle Spielercharaktere haben den selben "Body Type" um Anpassungsmöglichkeiten zu vereinfachen. Jeder Spieler kann alle freigeschalteten Accessoires frei kombinierbar ausrüsten. Sie sollten das Gameplay nie zu Gunsten des Spielers verändern und ihn beispielsweise schwerer erkennbar machen. Accessoires die dem Spieler Nachteile geben, wie Größere Hitboxen oder leichtere Erkennbarkeit sind erlaubt, da dies zur Dynamik eines Party Games passt.
 
 Accessoires können in folgender Excel eingesehen werden:
@@ -95,7 +95,7 @@ Gadget Skins
 Gadget Icons Im Shop passen sich an den Gadget Skin an
 
 
-3.5.6  Spieler Rollen
+### 3.5.6  Spieler Rollen
 
 Hero: Die Helden haben keine Zugriff auf Gadgets oder Buffs. Helden Können sich nur mit Waffen die sie vom Boden aufheben verteidigen, dies gilt ebenfalls für fallengelassene Waffen und Gadgets der Villains. Helden gewinnen wenn zum ablaufen der Zeit auch nur ein Held lebt, wenn sie das Map Ziel erfüllen oder den Villains zuvor kommen und sie vorher ausschalten. Ein Held gibt beim Besiegen einen (1) Credit
 
@@ -111,7 +111,7 @@ Alltagsheld:
 
 Super-Agent:
 
-3.6  Ziel-Konfliktdarstellung
+## 3.6  Ziel-Konfliktdarstellung
 
 Ziel des Spiels ist es über das andere Team zu Triumphieren
 Dies kann auf verschiedene Wege erreicht werden
@@ -133,23 +133,23 @@ Dies wird über das Leaderboard als "Super Power" angezeigt
 
 # 4. Gameplay, Mechaniken, Kampf und Interaktionssystem
 
-4.1  Gameplay 
+## 4.1  Gameplay 
 
 Die Steuerung ist unter dieser Excel zu finden:
 
-4.1.1 Core Game Loop
+### 4.1.1 Core Game Loop
 
 ![Art Piepline (3)](https://user-images.githubusercontent.com/100286052/231098682-1b13d848-a43e-480f-b003-2671b6a1016d.png)
  
-4.2 Gameplay ausgeschrieben 
+## 4.2 Gameplay ausgeschrieben 
 
 Die Spieler Spawnen Map abhängig auf zufällig festgelegten Orten oder in einem Spawnberreich ohne Bewaffnung. Zu beginn läuft ein Timer für eine Kurze Vorbereitungsphase. Die Spieler sollen zuerst die Map erkunden, Waffen die sowohl zufällig als auch an festgelegten Orten Spawnen suchen und sich positionieren. Nach Ablauf des Timers werden den Spielern rollen zugewiesen. Nun müssen die Villains die Helden möglichst unbemerkt ausschalten, hierzu können sie Gadgets aus ihrem Store Kaufen. Gadgets kosten Credits, welche man vom Besiegen von Feinden erhält. Die Helden versuchen den Villains zuvor zu kommen indem sie sie identifizieren und ausschalten. Alternativ können Helden ein Map Ziel erfüllen um zu siegen.
 
 Auf den Maps sind außerdem durch Rätsel Secrets versteckt, welche den Spielern Achievements und Unlocks ermöglichen sowie Einsicht in Lore. Lore kann man auch durch Item Beschreibungen erfahren.
 
-4.3  Mechaniken 
+## 4.3  Mechaniken 
 
-4.3.1 Phasen
+### 4.3.1 Phasen
 
 Vorbereitung: Die Spieler Spawnen ohne Waffen und haben 20 Sekunden um sich auszurüsten und zu Positionieren. Sollten sie vor Rundenbeginn durch Fallschaden sterben Spawnen sie am Ende der Vorbereitungsphase erneut. In der Vorbereitungsphase bekommt kein Spieler Schaden durch Schusswaffen. Am Ende der Vorbereitungsphase werden den Spielern Ihre Rollen zugeteilt
 
@@ -160,13 +160,13 @@ Endphase: Es wird im Endscreen für 5 Sekunden gezeigt welches Team gewonnen hat
 Spielende: Nach 5 Runden wird im Anschluss zum Endscreen die Platzierung der besten 3 Spielern mit ihren Charakteren gezeigt und das Spiel geht zurück zum Hauptmenü.
 Spieler-Mechaniken:
 
-4.4  Interaktionssystem 
+## 4.4  Interaktionssystem 
 
 Der Spieler kann mit E Waffen aufheben und Türen/ Objekte aktivieren.
 Der Spieler kann Gewisse Items aufheben und Transportieren, dafür muss er die "Hände" ausrüsten und "LMB" drücken. Im anschluss kann der Spieler durch das Drücken von "RMB" den Gegenstand fallen lassen und mit "LMB" den Gegenstand werfen
 Man kann die Leiche eines Spielers mit E untersuchen und dessen Rolle und Todesursache einsehen.
 
-4.5  Kampfsystem 
+## 4.5  Kampfsystem 
 
 Die Spieler kämpfen wie in einem "Map Controll" basiertem Shooter gegeneinander.
 Das Gunplay ist aus der Egoperspektive, kann aber durch die ausgewählte Waffe auch verändert werden.
@@ -176,7 +176,7 @@ Man kann mit dem "RMB" bei ausgerüsteter Nahkampfwaffe Spieler Schubsen
 
 Die details zu den Waffen und deren Eigenschaften sind unter dieser Excel Tabelle zu finden:
 
-4.6  Slots
+## 4.6  Slots
 
 Slots des Spielers welche mit Waffen und Gegenständen ausgerüstet werden können, Ist nichts im Inventar (Bei Spawn zum Beispiel) sind automatisch nur die Hände ausgerüstet. Der Spieler kann durch das drüber laufen Waffen in ihre Slots bekommen oder direkt durch das Drücken von E ausrüsten/ austauschen
 
@@ -198,7 +198,7 @@ Slot 8: Gadget 4
 
 Slot 9: Hände
 
-4.7 Rollen
+## 4.7 Rollen
 
 Ist unter dem Punkt "3.5.6  Spieler Rollen" textuell weiter einlesbar. Hier folgen relevante Stats:
 
@@ -249,11 +249,11 @@ Alltagsheld:
 
 Super-Agent:
 
-4.8 Shopsystem
+## 4.8 Shopsystem
 
 Verschiedene Rollen haben ihren eigenen Gadget Shop. Im Gadgetshop können sich diese Spieler Vorteile in Form von Waffen, Ausrüstung und Buffs erkaufen.
 
-4.9 Gadgets
+## 4.9 Gadgets
 
 Sind unter folgender Excel einzusehen:
 
@@ -269,9 +269,9 @@ Buffs: Powerups für mehr Schaden, Geschwindigkeit, etc...
 
 # 5. Interface Design
 
-5.1  Visuelles Interface
+## 5.1  Visuelles Interface
 
-5.2  Steuerungsinterface 
+## 5.2  Steuerungsinterface 
 
 Der Übergang im Hauptmenü zu den Untermenüs soll an Persona 5 erinnern. Wählt man einen Unterreiter bewegt sich die Kamera in eine andere Perspektive, das Menü wird wie eine Szene gewechselt, im Anschluss werden Menüs immersiv angezeigt
 
@@ -306,44 +306,44 @@ Kamera fährt zu einem Open air Autokino, auf der Leihenwand werden die Credits 
 Spielverlassen:
 Der Charakter fällt vom Dach, Bildschirm wird schwarz.
 
-5.3  Audio
+## 5.3  Audio
 
 # 6. Level Design
 
-6.1.  Level-Struktur 
+## 6.1.  Level-Struktur 
 
-6.2  Gameplay Ansicht mit UI
+## 6.2  Gameplay Ansicht mit UI
 
 # 7. Game Art
 
-7.1  Art Style
+## 7.1  Art Style
 
-7.2  Schrift
+## 7.2  Schrift
 
-7.3  Game Assets
+## 7.3  Game Assets
 
-7.4  Animation
+## 7.4  Animation
 
-7.4.1 Charaktere
+### 7.4.1 Charaktere
 
-7.4.2 Props
+### 7.4.2 Props
 
-7.5  Skizzen 
+## 7.5  Skizzen 
 Hier einige Skizzen, welche für das Projekt angefertigt wurden:
 
-7.6  Farbpalette 
+## 7.6  Farbpalette 
 
-7.7  Moodboards 
+## 7.7  Moodboards 
 
-7.8  Technical Art Vorgaben 
+## 7.8  Technical Art Vorgaben 
 
 # 8. Development Struktur
 
-8.1  Ordnerstruktur 
+## 8.1  Ordnerstruktur 
  
 Ordnerstruktur Github
  
-8.2  Namenskonvektion Dateien 
+## 8.2  Namenskonvektion Dateien 
  
 Dateinamen Vorgabe
  
@@ -352,7 +352,7 @@ Beispiel:
 •	Blueprint einer Animation: BP_Anim_[Name des Animation Blueprints]
 •	Blueprint eines Partikelsystems: BP_PS_[Name des Partikel Blueprints]
 
-8.3  Namenskonvektion der Attribute 
+## 8.3  Namenskonvektion der Attribute 
 Attribute innerhalb von Blueprints sollen immer groß geschrieben werden. Falls es sich um ein Boolean handelt, sollen die mit mit einem "Is" und einem Fragezeichen am Ende geschrieben werden.
 Beispiel:
 Actors:
@@ -365,18 +365,18 @@ Werte:
 •	Direction
 •	Speed
 
-8.4  Menüstrukturierung 
+## 8.4  Menüstrukturierung 
 
-8.5  Tastenbelegung
+## 8.5  Tastenbelegung
  
-8.6 Technische Vorgaben
+## 8.6 Technische Vorgaben
 •	Auflösung: Vollbild Full HD (1920x1080)
 •	Tastatursteuerung (siehe Tastenbelegung 8.5)
 •	Soundoptionen
 •	Helligkeitsoptionen
 # 9. Projektpläne
 
-9.1  Definierte Ziele 
+## 9.1  Definierte Ziele 
 •	Escape-Room Mechanik
 •	Puppenhaus Räume 
 •	Puppen als Enemys
@@ -385,18 +385,18 @@ Werte:
 •	Game Over bei drei berührungen durch eine Puppe
 •	Interaktion durch das aufheben von Schlüsseln
 •	Keine Interaktion mit Puppen möglich
-9.2  Terminplan 
+## 9.2  Terminplan 
  
 Termine
  
-9.3 Level Plan 
+## 9.3 Level Plan 
  
 Level Abarbeitung
  
-9.4  Projektteilzielplan 
+## 9.4  Projektteilzielplan 
  
  
-9.5  Projektstrukturplan 
+## 9.5  Projektstrukturplan 
  
 Strukturplan
  
