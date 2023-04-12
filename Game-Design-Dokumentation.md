@@ -53,9 +53,9 @@ In dem Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch b
 
 ### 3.3.1 Maps 
 
-+Supervillain Hideout
+Supervillain Hideout
 
-+Shrink Escape
+Shrink Escape
 
 ## 3.4  Environment 
 
@@ -97,19 +97,19 @@ Gadget Icons Im Shop passen sich an den Gadget Skin an
 
 ### 3.5.6  Spieler Rollen
 
-Hero: Die Helden haben keine Zugriff auf Gadgets oder Buffs. Helden Können sich nur mit Waffen die sie vom Boden aufheben verteidigen, dies gilt ebenfalls für fallengelassene Waffen und Gadgets der Villains. Helden gewinnen wenn zum ablaufen der Zeit auch nur ein Held lebt, wenn sie das Map Ziel erfüllen oder den Villains zuvor kommen und sie vorher ausschalten. Ein Held gibt beim Besiegen einen (1) Credit
+• Hero: Die Helden haben keine Zugriff auf Gadgets oder Buffs. Helden Können sich nur mit Waffen die sie vom Boden aufheben verteidigen, dies gilt ebenfalls für fallengelassene Waffen und Gadgets der Villains. Helden gewinnen wenn zum ablaufen der Zeit auch nur ein Held lebt, wenn sie das Map Ziel erfüllen oder den Villains zuvor kommen und sie vorher ausschalten. Ein Held gibt beim Besiegen einen (1) Credit
 
-Villain: Villains haben Zugriff auf Villain Gadgets und Buffs aus ihrem Shop. Diese werden durch Credits gekauft die sie zum Start der Runde haben oder durch das besiegen von Gegner erhalten. Villains müssen zum Start der Runde Waffen suchen um sich zu verteidigen und können fallengelassenen Waffen und Ausrüstung aufheben. Villains gewinnen wenn sie die Helden dabei hindern können ihr Map Ziel zu erreichen und sie vorher Ausschalten ohne selbst ausgeschaltet zu werden. Hierbei haben sie den Vorteil das niemand zu Beginn weiß wer ein Villain ist und sie sich als Helden ausgeben. Es ist also auch Möglich als Villain andere Spieler durch geschicktes handeln in die Irre zu Führen und gegeneinander aus zu spielen.
+• Villain: Villains haben Zugriff auf Villain Gadgets und Buffs aus ihrem Shop. Diese werden durch Credits gekauft die sie zum Start der Runde haben oder durch das besiegen von Gegner erhalten. Villains müssen zum Start der Runde Waffen suchen um sich zu verteidigen und können fallengelassenen Waffen und Ausrüstung aufheben. Villains gewinnen wenn sie die Helden dabei hindern können ihr Map Ziel zu erreichen und sie vorher Ausschalten ohne selbst ausgeschaltet zu werden. Hierbei haben sie den Vorteil das niemand zu Beginn weiß wer ein Villain ist und sie sich als Helden ausgeben. Es ist also auch Möglich als Villain andere Spieler durch geschicktes handeln in die Irre zu Führen und gegeneinander aus zu spielen.
 
-Superhero: Gehört zu den Helden, hat jedoch zugriff auf den Superhelden Shop und kann wie der Villain Gadgets und Buffs Kaufen. Der Superheld ist für alle Spieler durch ein Transparentes Icon klar erkennbar. Was ihn zum Schutzort für Helden und Zielscheibe für Villains macht. Der Superheld muss zu beginn der Runde Waffen suchen. Der Superheld hat zu beginn der Runde Credits für den Shop und bekommt einen Credit wenn er eine Villain selbst erledigt und alle nicht verwendeten Credits die der Villain bei sich hatte, sobald er untersucht wurde. Der Superheld gewinnt auf die Selbe Art wie der Held
+• Superhero: Gehört zu den Helden, hat jedoch zugriff auf den Superhelden Shop und kann wie der Villain Gadgets und Buffs Kaufen. Der Superheld ist für alle Spieler durch ein Transparentes Icon klar erkennbar. Was ihn zum Schutzort für Helden und Zielscheibe für Villains macht. Der Superheld muss zu beginn der Runde Waffen suchen. Der Superheld hat zu beginn der Runde Credits für den Shop und bekommt einen Credit wenn er eine Villain selbst erledigt und alle nicht verwendeten Credits die der Villain bei sich hatte, sobald er untersucht wurde. Der Superheld gewinnt auf die Selbe Art wie der Held
 
-Antiheld:
+• Antiheld:
 
-Sidekick:
+• Sidekick:
 
-Alltagsheld:
+• Alltagsheld:
 
-Super-Agent:
+• Super-Agent:
 
 ## 3.6  Ziel-Konfliktdarstellung
 
@@ -204,54 +204,97 @@ Slot 9: Hände
 Ist unter dem Punkt "3.5.6  Spieler Rollen" textuell weiter einlesbar. Hier folgen relevante Stats:
 
 Hero: 
+
 Haben Credits: Nein
+
 Start Credits: 0
+
 Zugriff auf Shop: Nein
+
 Können Gadgets aufheben: Ja
+
 Spawn mit Waffen: Nein
+
 Können Waffen aufheben: Ja
+
 Credits bei Abschuss: 1
+
 Credits bei Identifikation: 0
+
 Zugriff auf Fallen: Nein
+
 Sieg durch Map Goal: Ja
+
 Sieg durch Timeout: Ja
+
 Sieg durch ausschalten des anderen Teams: Ja
+
 
 Villain: 
+
 Haben Credits: Ja
+
 Start Credits: 6
+
 Zugriff auf Shop: Villain-shop
+
 Können Gadgets aufheben: Ja
+
 Spawn mit Waffen: Nein
+
 Können Waffen aufheben: Ja
+
 Credits bei Abschuss: 1
+
 Credits bei Identifikation: Alle übrigen
+
 Zugriff auf fallen: Ja
+
 Sieg durch Map Goal: Nein
+
 Sieg durch Timeout: Nein
+
 Sieg durch ausschalten des anderen Teams: Ja
 
+
 Superhero: 
+
 Haben Credits: Ja
+
 Start Credits: 3
+
 Zugriff auf Shop: Superhero-shop 
+
 Können Gadgets aufheben: Ja
+
 Spawn mit Waffen: Nein
+
 Können Waffen aufheben: Ja
+
 Credits bei Abschuss: 1
+
 Credits bei Identifikation: Alle übrigen
+
 Zugriff auf Fallen: Nein
+
 Sieg durch Map Goal: Ja
+
 Sieg durch Timeout: Ja
+
 Sieg durch ausschalten des anderen Teams: Ja
+
 
 Antiheld:
 
+
 Sidekick:
+
 
 Alltagsheld:
 
+
 Super-Agent:
+
 
 ## 4.8 Shopsystem
 
@@ -288,6 +331,23 @@ Drei Punkt Landungspad: Man landet in der drei Punkt Landung auf diesem Pad ohne
 # 5. Interface Design
 
 ## 5.1  Visuelles Interface
+Visuelles Interface ist Rollenabhängig
+
+• Held: Sieht seine Rolle, Ausdauer, Munition und Gesundheit. Teammitglieder oder Fallen Icons werden nicht angezeigt. Beim ansehen der Mitspieler sieht man deren Namen. Diverse Gadget anzeigen wie Timer werden nicht angezeigt.
+
+• Villain: Sieht seine Rolle, Ausdauer, Munition und Gesundheit. Teammitglieder und Fallen Icons werden angezeigt. Beim ansehen der Mitspieler sieht man deren Namen. Diverse Gadget anzeigen wie Timer werden angezeigt.
+
+• Superhero: Sieht seine Rolle, Ausdauer, Munition und Gesundheit. Teammitglieder oder Fallen Icons werden nicht angezeigt. Beim ansehen der Mitspieler sieht man deren Namen. Diverse Gadget anzeigen wie Timer werden nicht angezeigt. Beim anvisieren wird ein Superhero Icon angezeigt.
+
+• Supervillain:
+
+• Antiheld:
+
+• Sidekick:
+
+• Alltagsheld:
+
+• Super-Agent:
 
 ## 5.2  Steuerungsinterface 
 
@@ -298,15 +358,15 @@ Hauptmenü: Der Spielercharakter springt ins Bild auf das Dach eines Hochhauses 
 
 Startmenü: Wurde Start gedrückt dreht sich die Kamera um den Charakter, man sieht ihn von hinten auf weiterer Entfernung, man sieht die Skyline der Stadt. Im Vordergrund ist eine Reklame auf der nun Navigiert wird zwischen:
 
-Spiel Starten
+* Spiel Starten
 
-Hideout
+* Hideout
 
-Optionen
+* Optionen
 
-Credits
+* Credits
 
-Spiel beenden
+* Spiel beenden
 
 Spiel Starten: 
 Der Charakter springt auf einen Zug die Kamera folgt und schwängt um ihn rum, auf dessen Seite wird die Lobby gesucht/gestartet
@@ -325,6 +385,9 @@ Spielverlassen:
 Der Charakter fällt vom Dach, Bildschirm wird schwarz.
 
 ## 5.3  Audio
+Heroic Orchestra style Music or 2000s Electrical Cartoon Opening depending on Map, Hero and Context.
+Funny Slapstick Sound Design
+Gun Sounds adjusted on Gun Design
 
 # 6. Live Service 
 
@@ -409,6 +472,12 @@ Hier einige Skizzen, welche für das Projekt angefertigt wurden:
 ## 8.7  Moodboards 
 
 ## 8.8  Technical Art Vorgaben 
+Higher Poly
+Comic Shader
+Toy/Future Gun Esthetik
+Redicoulus Gadget Design
+Parody Hero Design
+Popculture inspired Maps
 
 # 9. Development Struktur
 
@@ -423,6 +492,7 @@ Dateinamen Vorgabe
 Wenn ein Blueprint nicht für ein Mesh sondern für eine Animation, ein Material oder ähnliches erstellt wurde, soll die Datei im Namen darauf hinweisen.
 Beispiel:
 •	Blueprint einer Animation: BP_Anim_[Name des Animation Blueprints]
+
 •	Blueprint eines Partikelsystems: BP_PS_[Name des Partikel Blueprints]
 
 ## 9.3  Namenskonvektion der Attribute 
@@ -430,12 +500,17 @@ Attribute innerhalb von Blueprints sollen immer groß geschrieben werden. Falls 
 Beispiel:
 Actors:
 •	Item Held
+
 •	Objekt Pushed
+
 Booleans:
 •	Is Holding?
+
 •	Is Dead?
+
 Werte:
 •	Direction
+
 •	Speed
 
 ## 9.4  Menüstrukturierung 
@@ -444,25 +519,43 @@ Werte:
  
 ## 9.6 Technische Vorgaben
 •	Auflösung: Vollbild Full HD (1920x1080)
-•	Tastatursteuerung (siehe Tastenbelegung 8.5)
+
+•	Tastatursteuerung 
+
 •	Soundoptionen
+
 •	Helligkeitsoptionen
+
 # 10. Projektpläne
 
 ## 10.1  Definierte Ziele 
-•	Escape-Room Mechanik
-•	Puppenhaus Räume 
-•	Puppen als Enemys
-•	Puppen mit verschiedenen Verfolgermustern
-•	Rätsel in Form von versteckten Schlüsseln
-•	Game Over bei drei berührungen durch eine Puppe
-•	Interaktion durch das aufheben von Schlüsseln
-•	Keine Interaktion mit Puppen möglich
+•	Shooter Mechanik
+
+•	Rollenverteilung
+
+•	Rollenfunktion
+
+•	Villain Shop
+
+•	Map Traps
+
+•	Map Goals
+
+•	Customisation
+
+•	Level System
+
+•	Unlock System
+
+•	Achivement System
+
+•	DLC-System
+
 ## 10.2  Terminplan 
  
 Termine
  
-## 10.3 Level Plan 
+## 10.3 Content Roadmap
  
 Level Abarbeitung
  
