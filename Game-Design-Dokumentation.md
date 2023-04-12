@@ -184,23 +184,15 @@ Die details zu den Waffen und deren Eigenschaften sind unter dieser Excel Tabell
 
 Slots des Spielers welche mit Waffen und Gegenständen ausgerüstet werden können, Ist nichts im Inventar (Bei Spawn zum Beispiel) sind automatisch nur die Hände ausgerüstet. Der Spieler kann durch das drüber laufen Waffen in ihre Slots bekommen oder direkt durch das Drücken von E ausrüsten/ austauschen
 
-Slot 1: Handfeuerwaffen
-
-Slot 2: Gewehre
-
-Slot 3: Nahkampf
-
-Slot 4: Granate
-
-Slot 5: Gadget 1
-
-Slot 6: Gadget 2
-
-Slot 7: Gadget 3
-
-Slot 8: Gadget 4
-
-Slot 9: Hände
+1. Slot: Handfeuerwaffen
+2. Slot: Gewehre
+3. Slot: Nahkampf
+4. Slot: Granate
+5. Slot: Gadget 1
+6. Slot: Gadget 2
+7. Slot: Gadget 3
+8. Slot: Gadget 4
+9. Slot: Hände
 
 ## 4.7 Rollen
 
