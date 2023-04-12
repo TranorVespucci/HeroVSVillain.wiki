@@ -59,9 +59,33 @@ Unterdessen tritt Prax Kópima seinen weg der Buße an, auf das er nie wieder in
 
 Plimmýra hat in den Momenten des Chaos nur Code ausgeführt, erst als es zu spät war hat das Programm welches für die Massenauslöschung verantwortlich war, Intelligenz entwickelt. Mit dem Folgen seiner Taten im klaren und aussichtsloser Situation ging es einen Tiefenschlaf ein, auf das es den Menschen Helfen wird, sollten sie sich von dem Schlag erholen und es aus dem schlaf erwachen
 
-3.2.1 Entstehung der Ersten Super Helden
+### 3.2.1 Entstehung der Ersten Super Helden
 1962 kommt es in Deutschland Vin C. Nette Vorfall 
-In dem Norddeutschen Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch bei dem Großteile des Dorfes unter der Erdmasse zusammen mit dessen Einwohnern verschwanden
+In dem Norddeutschen Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch bei dem Großteile des Dorfes unter der Erdmasse zusammen mit dessen Einwohnern verschwanden.
+Bergungsmaßnahmen wurden schnell beschlossen, doch schon nach einem Tag abgebrochen. Die Lage war zu aussichtslos, kein Team und keine Ausrüstung der Welt könnte eine Ganze Stadt schnell genug ausgraben um noch jemand retten  zu können. Der Vorfall sollte als eine Tragödie in die Geschichtsbücher eingehen. Doch dem war nicht so.
+
+3 Tage seid dem sie vergraben wurden erreichten die Überlebenden des Erdrutsches die Freiheit, angeführt von Vincent Nette. 
+Das Dorf ist bei dem Erdrutsch nicht einfach vergraben worden, es wurde förmlich verschlungen und in ein Unterirdisches Höhlensystem gezogen.
+Vincent Erwachte, vergraben unter Schutt in einem Abgelegenen Höhlenteil. Die Strukturen um ihn herum waren jedoch nicht erodiert oder gar brüchig, es war kein Gestein, es war Metall. Das ganze Höhlensystem war von ihm durchzogen, wenigen Säulen und Lücken im Gestein zeigten das hier etwas oder jemand hier vorher war.
+
+Auf dem weg andere Überlebende und den Ausgang zu suchen, fand Vincent sich nach Minuten des Erkundens in verschiedenste Räume wieder. Ihren Zweck konnte er nur erahnen, für ihn war es jedoch die Chance eine Art Tür zumindest zu finden. Bis er sich vor Maschinen wiederfand, uralt und kaum zu erkennen, erodiert bis zum Kern. Mit einer Ausnahme, eine Rüstung, zwar nicht vollständig aber intakt.
+
+Mit der Hoffnung sich vor Trümmern zu schützen wollten Vincent wenigstens den Helm Mitnehmen. Dieser erwachte bei Anziehen und passte seine Form an.
+Ein Hud Aktivierte sich vor Vincents Augen, seine Panik wurde jedoch schnell zu Selbstbewusstsein. Der Helm Kommunizierte mit ihm, er reagierte und gab ihm einen Überblick auf die gesamte Anlage. Er sah in Unterschiedliche Frequenzen wo sich Menschen befanden, welche Höhlen Teile Instabil sind und wer in Gefahr schwebt. Er wird bewusstgemacht das er sich in einer Antiken Bergbau Anlage befindet und der Helm teil der Ausrüstung für Höhlenarbeit war. Die Handschuhe könnten ihm Kraft geben und ihre Form für Arbeiten ändern, der Rest der Rüstung ist aufs erste verloren, können jedoch mit der richtigen Erzen von der Rüstung regeneriert werden.
+
+Mit den Handschuhen Ausgerüstet buddelte, grub und Bohrte er sich durch das gesamte Höhlensystem bis er alle Überlebenden an seiner Seite Hatte, seine Rüstung fast vollständig wiederhergestellt führte er sie in die Freiheit, Gefeiert und geliebt von allen Dorfbewohnern
+
+Die Nachricht ihrer Rettung verbreitete sich über Zeitung, Radio und Fernseher wie ein Lauffeuer, von Vincent wird jedoch nur gemunkelt.
+Am Abend der Bergung war die Abteilung der Sicherheit bei den Geretteten angekommen um Nachforschungen durchzuführen. Alle Bürger mussten eine Verschwiegenheitserklärung unterzeichnen und Vincent wurde in Gewahrsam genommen.
+
+In den Folgenden Tagen wurde eine Sperrzone wegen möglicher Einsturz gefahren um Dunkelstein aufgebaut. In dem Höhlensystem wurden Forschungsstationen errichtet und Vincent untersucht und befragt.
+
+Eine Eigene Abteilung wurde ins Leben gerufen, die Abteilung für Fossilsicherung. Unter dem Deckmantel der Dinosaurier Ausgrabungen wurde an der antiken Technik geforscht. Die alte Technologie wurde rückwärts entwickelt und die Grenzen von Vincents Rüstung getestet.
+
+Die Gerüchte um Dunkelstein sowie Gerüchte von Vincents Taten liefen bis über die Grenzen des Landes hinaus. Eine Drohung aus dem Ausland Informationen frei zu geben fiel auf taube Ohren. Bis Deutschland der Krieg erklärt wurde. Durch Hohe Investitionen in Forschung und Förderung der Abteilung für Fossilsicherung waren nicht die Ressourcen da spontan eine Armee auf zu ziehen und Kampffertig zu machen. Also Entschied man sich ein Risiko ein zu gehen welches die Welt veränderte. Man versuchte die Kräfte von Vincent zu Duplizieren oder andere durch die Antike Technik zu entwickeln. Bis die Tests begannen.
+Im laufe des ersten Jahres entstanden so drei neue Helden, welche zusammen mit Vincent den drohenden Krieg aufhalten bevor dieser die Ländergrenzen Überhaupt erreicht.
+
+Als Aushängeschild wurde Falko, als Freedom F
 
 ### 3.2.2 Geschichte der Superhelden
 
