@@ -85,7 +85,7 @@ Eine Eigene Abteilung wurde ins Leben gerufen, die Abteilung für Fossilsicherun
 Die Gerüchte um Dunkelstein sowie Gerüchte von Vincents Taten liefen bis über die Grenzen des Landes hinaus. Eine Drohung aus dem Ausland Informationen frei zu geben fiel auf taube Ohren. Bis Deutschland der Krieg erklärt wurde. Durch Hohe Investitionen in Forschung und Förderung der Abteilung für Fossilsicherung waren nicht die Ressourcen da spontan eine Armee auf zu ziehen und Kampffertig zu machen. Also Entschied man sich ein Risiko ein zu gehen welches die Welt veränderte. Man versuchte die Kräfte von Vincent zu Duplizieren oder andere durch die Antike Technik zu entwickeln. Bis die Tests begannen.
 Im laufe des ersten Jahres entstanden so drei neue Helden, welche zusammen mit Vincent den drohenden Krieg aufhalten bevor dieser die Ländergrenzen Überhaupt erreicht.
 
-Als Aushängeschild wurde Falko, als Freedom F
+Als Aushängeschild wurde Falko, als Freedom Fighter
 
 ### 3.2.2 Geschichte der Superhelden
 
