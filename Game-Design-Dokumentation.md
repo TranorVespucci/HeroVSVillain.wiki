@@ -36,8 +36,8 @@ Es ist möglich so mehrere Personen, Fraktionen, Orte und Gegenstände auf Langz
 ## 3.2  Lore
 
 3.2.1 Entstehung der Ersten Super Helden
-1762 kommt es in Deutschland Vin C. Violet Vorfall 
-In dem Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch bei dem Großteile des Dorfes unter der Erdmasse zusammen mit dessen Einwohnern verschwanden
+1762 kommt es in Deutschland Vin C. Nette Vorfall 
+In dem Norddeutschen Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch bei dem Großteile des Dorfes unter der Erdmasse zusammen mit dessen Einwohnern verschwanden
 
 ### 3.2.2 Geschichte der Superhelden
 
@@ -53,9 +53,9 @@ In dem Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch b
 
 ### 3.3.1 Maps 
 
-Supervillain Hideout
+* Supervillain Hideout
 
-Shrink Escape
+* Shrink Escape
 
 ## 3.4  Environment 
 
@@ -74,25 +74,26 @@ Shrink Escape
 Alle Spielercharaktere haben den selben "Body Type" um Anpassungsmöglichkeiten zu vereinfachen. Jeder Spieler kann alle freigeschalteten Accessoires frei kombinierbar ausrüsten. Sie sollten das Gameplay nie zu Gunsten des Spielers verändern und ihn beispielsweise schwerer erkennbar machen. Accessoires die dem Spieler Nachteile geben, wie Größere Hitboxen oder leichtere Erkennbarkeit sind erlaubt, da dies zur Dynamik eines Party Games passt.
 
 Accessoires können in folgender Excel eingesehen werden:
+
 Accessoires decken Folgende Bereiche ab:
 
-Skin Sets (Ganzer Charakter)
-Kopf Ausrüstung
-Linke und rechte Schulter
-Taschen und Accessoires an den
-Linker und rechter Arm
-Taschen und Accessoires an den Armen
-(Linke und rechte Hand)
-Beine
-Taschen und Accessoires an den Beinen
-Schuhe
-Rucksack
+* Skin Sets (Ganzer Charakter)
+* Kopf Ausrüstung
+* Linke und rechte Schulter
+* Taschen und Accessoires an den
+* Linker und rechter Arm
+* Taschen und Accessoires an den Armen
+* (Linke und rechte Hand)
+* Beine
+* Taschen und Accessoires an den Beinen
+* Schuhe
+* Rucksack
 
-Standard Waffen Skins
-Standard Waffen Gadgets
+* Standard Waffen Skins
+* Standard Waffen Gadgets
 
-Gadget Skins
-Gadget Icons Im Shop passen sich an den Gadget Skin an
+* Gadget Skins
+* Gadget Icons Im Shop passen sich an den Gadget Skin an
 
 
 ### 3.5.6  Spieler Rollen
@@ -151,13 +152,13 @@ Auf den Maps sind außerdem durch Rätsel Secrets versteckt, welche den Spielern
 
 ### 4.3.1 Phasen
 
-Vorbereitung: Die Spieler Spawnen ohne Waffen und haben 20 Sekunden um sich auszurüsten und zu Positionieren. Sollten sie vor Rundenbeginn durch Fallschaden sterben Spawnen sie am Ende der Vorbereitungsphase erneut. In der Vorbereitungsphase bekommt kein Spieler Schaden durch Schusswaffen. Am Ende der Vorbereitungsphase werden den Spielern Ihre Rollen zugeteilt
+* Vorbereitung: Die Spieler Spawnen ohne Waffen und haben 20 Sekunden um sich auszurüsten und zu Positionieren. Sollten sie vor Rundenbeginn durch Fallschaden sterben Spawnen sie am Ende der Vorbereitungsphase erneut. In der Vorbereitungsphase bekommt kein Spieler Schaden durch Schusswaffen. Am Ende der Vorbereitungsphase werden den Spielern Ihre Rollen zugeteilt
 
-Spielphase: Den Spielern wurden die Rollen zugeteilt und das Spiel beginnt bis eines der Teams gewinnt. Eine Runde dauert 4 Minuten, jeder getöteter Held addiert 1 Minute zu dem Timer. 
+* Spielphase: Den Spielern wurden die Rollen zugeteilt und das Spiel beginnt bis eines der Teams gewinnt. Eine Runde dauert 4 Minuten, jeder getöteter Held addiert 1 Minute zu dem Timer. 
 
-Endphase: Es wird im Endscreen für 5 Sekunden gezeigt welches Team gewonnen hat, im Anschluss wird das Leaderboard und dessen Veränderungen für 10 Sekunden gezeigt angezeigt. Im Anschluss geht es zurück zur Vorbereitungsphase.
+* Endphase: Es wird im Endscreen für 5 Sekunden gezeigt welches Team gewonnen hat, im Anschluss wird das Leaderboard und dessen Veränderungen für 10 Sekunden gezeigt angezeigt. Im Anschluss geht es zurück zur Vorbereitungsphase.
 
-Spielende: Nach 5 Runden wird im Anschluss zum Endscreen die Platzierung der besten 3 Spielern mit ihren Charakteren gezeigt und das Spiel geht zurück zum Hauptmenü.
+* Spielende: Nach 5 Runden wird im Anschluss zum Endscreen die Platzierung der besten 3 Spielern mit ihren Charakteren gezeigt und das Spiel geht zurück zum Hauptmenü.
 Spieler-Mechaniken:
 
 ## 4.4  Interaktionssystem 
@@ -219,70 +220,40 @@ Hero:
 
 
 Villain: 
-
-Haben Credits: Ja
-
-Start Credits: 6
-
-Zugriff auf Shop: Villain-shop
-
-Können Gadgets aufheben: Ja
-
-Spawn mit Waffen: Nein
-
-Können Waffen aufheben: Ja
-
-Credits bei Abschuss: 1
-
-Credits bei Identifikation: Alle übrigen
-
-Zugriff auf fallen: Ja
-
-Sieg durch Map Goal: Nein
-
-Sieg durch Timeout: Nein
-
-Sieg durch ausschalten des anderen Teams: Ja
-
+* Haben Credits: Ja
+* Start Credits: 6
+* Zugriff auf Shop: Villain-shop
+* Können Gadgets aufheben: Ja
+* Spawn mit Waffen: Nein
+* Können Waffen aufheben: Ja
+* Credits bei Abschuss: 1
+* Credits bei Identifikation: Alle übrigen
+* Zugriff auf fallen: Ja
+* Sieg durch Map Goal: Nein
+* Sieg durch Timeout: Nein
+* Sieg durch ausschalten des anderen Teams: Ja
 
 Superhero: 
-
-Haben Credits: Ja
-
-Start Credits: 3
-
-Zugriff auf Shop: Superhero-shop 
-
-Können Gadgets aufheben: Ja
-
-Spawn mit Waffen: Nein
-
-Können Waffen aufheben: Ja
-
-Credits bei Abschuss: 1
-
-Credits bei Identifikation: Alle übrigen
-
-Zugriff auf Fallen: Nein
-
-Sieg durch Map Goal: Ja
-
-Sieg durch Timeout: Ja
-
-Sieg durch ausschalten des anderen Teams: Ja
-
+* Haben Credits: Ja
+* Start Credits: 3
+* Zugriff auf Shop: Superhero-shop 
+* Können Gadgets aufheben: Ja
+* Spawn mit Waffen: Nein
+* Können Waffen aufheben: Ja
+* Credits bei Abschuss: 1
+* Credits bei Identifikation: Alle übrigen
+* Zugriff auf Fallen: Nein
+* Sieg durch Map Goal: Ja
+* Sieg durch Timeout: Ja
+* Sieg durch ausschalten des anderen Teams: Ja
 
 Antiheld:
 
-
 Sidekick:
-
 
 Alltagsheld:
 
-
 Super-Agent:
-
 
 ## 4.8 Shopsystem
 
@@ -294,27 +265,28 @@ Sind unter folgender Excel einzusehen:
 
 Gadget Kategorien:
 
-Powerwaffen: Starke Waffen mit viel Feuerkraft oder ähnlichen Eigenschaften wie hohe Feuerrate, Sprengschaden, etc...
+* Powerwaffen: Starke Waffen mit viel Feuerkraft oder ähnlichen Eigenschaften wie hohe Feuerrate, Sprengschaden, etc...
 
-Fortbewegung: Werkzeuge zur Fortbewegung wie Teleportation, Greifhaken, etc...
+* Fortbewegung: Werkzeuge zur Fortbewegung wie Teleportation, Greifhaken, etc...
 
-Gadget: Tools welche anderweitig Funktionen haben wie Unsichtbarkeit, Skin tausch, etc...
+* Gadget: Tools welche anderweitig Funktionen haben wie Unsichtbarkeit, Skin tausch, etc...
 
-Buffs: Powerups für mehr Schaden, Geschwindigkeit, etc...
+* Buffs: Powerups für mehr Schaden, Geschwindigkeit, etc...
 
 ## 4.9-2 Fallen 
 
 Auf den Maps gibt es Diverse Fallen die von den Villains genutzt werden können. Sie können sie aus der Entfernung durch "E" aktivieren indem sie das nur für sie einsehbare Icon anvisieren und aktivieren.
+
 Die Art der Falle ist Map abhängig und kostet je nach Falle unterschiedlich viel.
 
 ## 4.9-3 Superspots
 Einige Maps haben spezielle Interaktionsmöglichkeiten die die Fortbewegungsmöglichkeiten des Spielers beeinflussen:
 
-Jump pads: Springe weiter/höher und erhalte keinen Fallschaden bei der Landung
-Anti Gravitations: Aufzug: Lässt den Spieler hoch oder runter schweben
-Wall run spot: Man legt eine kurze Entfernung mithilfe eines Wall Runs zurück
-Rutsch seil: Man rutscht gerade ein Seil von Punkt zu punkt
-Drei Punkt Landungspad: Man landet in der drei Punkt Landung auf diesem Pad ohne fallschaden zu bekommen
+* Jump pads: Springe weiter/höher und erhalte keinen Fallschaden bei der Landung
+* Anti Gravitations: Aufzug: Lässt den Spieler hoch oder runter schweben
+* Wall run spot: Man legt eine kurze Entfernung mithilfe eines Wall Runs zurück
+* Rutsch seil: Man rutscht gerade ein Seil von Punkt zu punkt
+* Drei Punkt Landungspad: Man landet in der drei Punkt Landung auf diesem Pad ohne fallschaden zu bekommen
 
 # 5. Interface Design
 
@@ -342,34 +314,33 @@ Visuelles Interface ist Rollenabhängig
 Der Übergang im Hauptmenü zu den Untermenüs soll an Persona 5 erinnern. Wählt man einen Unterreiter bewegt sich die Kamera in eine andere Perspektive, das Menü wird wie eine Szene gewechselt, im Anschluss werden Menüs immersiv angezeigt
 
 Menüpunkte haben folgende Darstellung:
-Hauptmenü: Der Spielercharakter springt ins Bild auf das Dach eines Hochhauses und nimmt eine Heroische Pose ein, Das Logo wird groß oben eingeblendet und in der Mitte des Bildschirmes blinkt "Press any button to start"
 
-Startmenü: Wurde Start gedrückt dreht sich die Kamera um den Charakter, man sieht ihn von hinten auf weiterer Entfernung, man sieht die Skyline der Stadt. Im Vordergrund ist eine Reklame auf der nun Navigiert wird zwischen:
+### Hauptmenü: 
+Der Spielercharakter springt ins Bild auf das Dach eines Hochhauses und nimmt eine Heroische Pose ein, Das Logo wird groß oben eingeblendet und in der Mitte des Bildschirmes blinkt "Press any button to start"
+
+### Startmenü: 
+Wurde Start gedrückt dreht sich die Kamera um den Charakter, man sieht ihn von hinten auf weiterer Entfernung, man sieht die Skyline der Stadt. Im Vordergrund ist eine Reklame auf der nun Navigiert wird zwischen:
 
 * Spiel Starten
-
 * Hideout
-
 * Optionen
-
 * Credits
-
 * Spiel beenden
 
-Spiel Starten: 
+### Spiel Starten: 
 Der Charakter springt auf einen Zug die Kamera folgt und schwängt um ihn rum, auf dessen Seite wird die Lobby gesucht/gestartet
 
-Hideout: 
+### Hideout: 
 Die Kamera wandert den Wolkenkratzer Hinab und verschwindet unter dem Gullideckel im Abwasser Kanal. Das Hideout Menü wird geladen.
 Verlässt der Spieler den Hideout, Springt er nach oben, die Kamera folgt durch den Gullideckel und fährt Richtung Startmenü
 
-Optionen:
+### Optionen:
 Kamera Fährt auf eine Baustellemit Blick auf einem Plan an dem die Optionen angezeigt werden, selbe kamerafahrt zurück beim verlassen
 
-Credits:
+### Credits:
 Kamera fährt zu einem Open air Autokino, auf der Leihenwand werden die Credits angezeigt. Selbe Kamerafahrt rückwerts beim verlassen der Credits
 
-Spielverlassen:
+### Spielverlassen:
 Der Charakter fällt vom Dach, Bildschirm wird schwarz.
 
 ## 5.3  Audio
@@ -408,29 +379,29 @@ Neue Spielmodi sollen sich sehr nah an das Grundgerüst von Heros Versus Villain
 Neue potentielle Spielmodi:
 
 Prop Hunt:
-Man nimmt als versteckter die Form eines Props an und versteckt sich im Level
+* Man nimmt als versteckter die Form eines Props an und versteckt sich im Level
 Die Sucher müssen die finden und abschießen, dafür steht ihnen eine auswahl von Waffen zur Verfügung
 
 Hide n Seek:
-Als versteckter kann man sich in ausgewählte props und stellen verstecken das man durch diese nun clippen kann, es gibt diverse Teleporter auf der Map die einen Transportieren. Sprinten ist nicht möglich
+* Als versteckter kann man sich in ausgewählte props und stellen verstecken das man durch diese nun clippen kann, es gibt diverse Teleporter auf der Map die einen Transportieren. Sprinten ist nicht möglich
 
 Als sucher hat man nur eine Nahkampfwaffe und muss sein Ziel abschlagen um zu gewinnen. Sprinten ist nicht möglich
 
 Team Deathmatch:
-Map Controll based TDM, Power Waffen und Upgrades spawnen in vorherbestimmten Intervallen, wer diese Kontrolliert kann die Map zu seinen gunsten Kontrollieren und den Match verlauf bestimmen. Normale Waffen haben feste Spawnpunkte, jeder startet mit dem selben Waffen. welches Team zuerst 50 Punkte hat gewinnt.
+* Map Controll based TDM, Power Waffen und Upgrades spawnen in vorherbestimmten Intervallen, wer diese Kontrolliert kann die Map zu seinen gunsten Kontrollieren und den Match verlauf bestimmen. Normale Waffen haben feste Spawnpunkte, jeder startet mit dem selben Waffen. welches Team zuerst 50 Punkte hat gewinnt.
 
 Capture the Flag:
-Team Deathmatch mit dem Ziel die Flagge des Gegners in die eigene Base zu bringen und den Feind daran hindern dies ebenfalls zu tun, man gewinnt durch so erzielte Punkte/ mehr Punkte nach Timeout.
+* Team Deathmatch mit dem Ziel die Flagge des Gegners in die eigene Base zu bringen und den Feind daran hindern dies ebenfalls zu tun, man gewinnt durch so erzielte Punkte/ mehr Punkte nach Timeout.
 
 Super Team Deathmatch:
-Team Deathmatch aber man wählt feste Charaktere wie in Team Fortress oder Overwatch
+* Team Deathmatch aber man wählt feste Charaktere wie in Team Fortress oder Overwatch
 
 Cowabunga Modus:
-Team Deathmatch nur spawnt man mit zufälligen Waffen aus dem gesamten Shop Pool 
+* Team Deathmatch nur spawnt man mit zufälligen Waffen aus dem gesamten Shop Pool 
 
 
 Trainings Parkour:
-Verschiedene Schwing und Jump n run Parkours mit un ohne Gadget/Buffs
+Verschiedene Schwing und Jump n run Parkours mit und ohne Gadget/Buffs
 
 # 7. Level Design
 
@@ -518,25 +489,15 @@ Werte:
 
 ## 10.1  Definierte Ziele 
 •	Shooter Mechanik
-
 •	Rollenverteilung
-
 •	Rollenfunktion
-
 •	Villain Shop
-
 •	Map Traps
-
 •	Map Goals
-
 •	Customisation
-
 •	Level System
-
 •	Unlock System
-
 •	Achivement System
-
 •	DLC-System
 
 ## 10.2  Terminplan 
