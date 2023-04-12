@@ -74,6 +74,7 @@ In dem Norddeutschen Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu ein
 Alle Spielercharaktere haben den selben "Body Type" um Anpassungsmöglichkeiten zu vereinfachen. Jeder Spieler kann alle freigeschalteten Accessoires frei kombinierbar ausrüsten. Sie sollten das Gameplay nie zu Gunsten des Spielers verändern und ihn beispielsweise schwerer erkennbar machen. Accessoires die dem Spieler Nachteile geben, wie Größere Hitboxen oder leichtere Erkennbarkeit sind erlaubt, da dies zur Dynamik eines Party Games passt.
 
 Accessoires können in folgender Excel eingesehen werden:
+https://srhk-my.sharepoint.com/:x:/g/personal/11016857_stud_hochschule-heidelberg_de/Ee2O7m1xZptKp0dRD5vuhD4BhMhhn-PnjIidHxUqwRk2IA?e=PxLGk7
 
 Accessoires decken Folgende Bereiche ab:
 
@@ -136,7 +137,8 @@ Dies wird über das Leaderboard als "Super Power" angezeigt
 
 ## 4.1  Gameplay 
 
-Die Steuerung ist unter dieser Excel zu finden: https://srhk-my.sharepoint.com/:x:/r/personal/11016363_stud_hochschule-heidelberg_de/_layouts/15/Doc.aspx?sourcedoc=%7BE52B679C-7B65-45C2-84F6-44C1ECEDB10F%7D&file=Heros%20VS%20Villains%20Controll%20Layout.xlsx&action=default&mobileredirect=true
+Die Steuerung ist unter dieser Excel zu finden: 
+https://srhk-my.sharepoint.com/:x:/r/personal/11016363_stud_hochschule-heidelberg_de/_layouts/15/Doc.aspx?sourcedoc=%7BE52B679C-7B65-45C2-84F6-44C1ECEDB10F%7D&file=Heros%20VS%20Villains%20Controll%20Layout.xlsx&action=default&mobileredirect=true
 
 ### 4.1.1 Core Game Loop
 
