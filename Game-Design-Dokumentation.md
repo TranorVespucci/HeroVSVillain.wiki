@@ -204,13 +204,9 @@ Slot 9: Hände
 Ist unter dem Punkt "3.5.6  Spieler Rollen" textuell weiter einlesbar. Hier folgen relevante Stats:
 
 Hero: 
-
 Haben Credits: Nein
-
 Start Credits: 0
-
 Zugriff auf Shop: Nein
-
 Können Gadgets aufheben: Ja
 
 Spawn mit Waffen: Nein
