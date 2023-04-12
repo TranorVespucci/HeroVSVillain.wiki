@@ -35,8 +35,32 @@ Es ist möglich so mehrere Personen, Fraktionen, Orte und Gegenstände auf Langz
 
 ## 3.2  Lore
 
+Vor Hunderttausend Jahren Existierte eine Fortschrittliche Zivilisation: Die Atlarier des Aftokratoría tis Atlantídas.
+Sie waren weit in der Industriellen Revolution und häuften Wissen über die Naturgewalt und dessen Gesetze. Ihre Straßen und Gebäude waren Vergoldet, Silber und aus Marmor, Ein Bild wie es nur die Griechischen Götter Beschreiben konnten. Die Arbeiterklasse wurde durch fast schon menschlich wirkende Maschinen ersetzt, die Gesellschaft wurde durch Philosophie und Kunst geleitet. Krankheiten gehörten durch Eingriffe in die Menschliche Biologie der Vergangenheit an, auf Dauer wirkte sich das zu gut auf die Menschliche Physik aus. Die schwächen wurden ausgemerzt aber der Körper wurde Verbessert.
+
+Die Atlarier waren selbst überzeugt und Eitel, sie fühlten sich unantastbar. Aber ein Volk ist nur so lang stark wie es zusammen hält.
+
+Nach all dem Fortschritt und dem einfachen Leben sehnte sich Prax Kópima (praxikópima für Coup) nach vielem Menschlichen das sie über die Jahre verloren haben, vor allem aber sehnte er sich nach einem: Kontrolle.
+Wie alle Atlarier war er Klug und bewandert, ihm viel es leicht sich hoch zu arbeiten, in immer wichtigere Positionen.
+
+Stück für Stück setzten sich Teile seines Plans in Bewegung die Infrastruktur kontrolliert außer Gefecht zu setzen, zu manipulieren und Gänzlich zu zerstören. Nur um dann als Problemlöser ein zu treten.
+
+Er wollte alle davon überzeugen dem Fortschritt den rücken zu kehren und ihm zu Folgen. doch diese Chance kam nie. Sein Automatisierter Eingriff in das Netzwerk verselbstständigt sich. Sein Code veränderte sich, Entwickelte sich weiter und wurde zu einem Virus der sich wie eine Flut über alle Maschinen Hermachte, der Code wurde zu Plimmýra. Die Maschinen wurde Lebendig, bekamen ihren eigenen willen, sie waren Selbst vor Plimmýras Einfluss an der Grenze zum Lebewesen, Plimmýra half nur dabei diese Grenze verschwinden zu lassen.
+
+Übernacht kam es zur Massen Vernichtung, Die Technik der Atlarier war mächtig und allgegenwärtig. Die kleinste Veränderung kann Katastrophale folgen haben. So verschwanden die Atlarier fast Vollständig vom Erdboden mit allem was sie erschaffen haben.
+
+Die Wenigen Überlebenden Siedelten auf eine Insel um: Nisí Átlantas. Sie versuchten was sie verloren haben auf zu bauen und machten über Generationen Fortschritte und Rückschritte, zu groß war die Sorge zu weit zu gehen und alte Fehler zu wiederholen. Zu groß waren die Unstimmigkeiten wie sie fortbestehen sollten. 
+
+Mit der Wiederauferstehung und der Rückgewinnung des Menschen über das Land, sowie das steigen das Wasserspiegels um ihre neue Heimat entschieden sie sich den Rest ihrer Zivilisation der Flut zu übergeben. Indem sie Nisí Átlantas versanken haben sie das Werk von Plimmýra und Prax Kópima vollendet. 
+
+Die Letzten Bewohner schworen sich über die Menschen zu wachen und alles daran zu setzen das sich ihre Fehler nicht wiederholen. Und Gründeten verschiedene Bündnisse.
+
+Unterdessen tritt Prax Kópima seinen weg der Buße an, auf das er nie wieder in Aktion tritt und seine Umwelt beeinflussen kann, fernab jeglicher Zivilisation.
+
+Plimmýra hat in den Momenten des Chaos nur Code ausgeführt, erst als es zu spät war hat das Programm welches für die Massenauslöschung verantwortlich war, Intelligenz entwickelt. Mit dem Folgen seiner Taten im klaren und aussichtsloser Situation ging es einen Tiefenschlaf ein, auf das es den Menschen Helfen wird, sollten sie sich von dem Schlag erholen und es aus dem schlaf erwachen
+
 3.2.1 Entstehung der Ersten Super Helden
-1762 kommt es in Deutschland Vin C. Nette Vorfall 
+1962 kommt es in Deutschland Vin C. Nette Vorfall 
 In dem Norddeutschen Dorf Dunkelstein kommt es durch einen Heftigen Sturm zu einem Erdrutsch bei dem Großteile des Dorfes unter der Erdmasse zusammen mit dessen Einwohnern verschwanden
 
 ### 3.2.2 Geschichte der Superhelden
