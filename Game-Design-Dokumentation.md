@@ -203,27 +203,19 @@ Slot 9: Hände
 
 Ist unter dem Punkt "3.5.6  Spieler Rollen" textuell weiter einlesbar. Hier folgen relevante Stats:
 
-Hero: 
-Haben Credits: Nein
-Start Credits: 0
-Zugriff auf Shop: Nein
-Können Gadgets aufheben: Ja
-
-Spawn mit Waffen: Nein
-
-Können Waffen aufheben: Ja
-
-Credits bei Abschuss: 1
-
-Credits bei Identifikation: 0
-
-Zugriff auf Fallen: Nein
-
-Sieg durch Map Goal: Ja
-
-Sieg durch Timeout: Ja
-
-Sieg durch ausschalten des anderen Teams: Ja
+Hero:
+* Haben Credits: Nein
+* Start Credits: 0
+* Zugriff auf Shop: Nein
+* Können Gadgets aufheben: Ja
+* Spawn mit Waffen: Nein
+* Können Waffen aufheben: Ja
+* Credits bei Abschuss: 1
+* Credits bei Identifikation: 0
+* Zugriff auf Fallen: Nein
+* Sieg durch Map Goal: Ja
+* Sieg durch Timeout: Ja
+* Sieg durch ausschalten des anderen Teams: Ja
 
 
 Villain: 
