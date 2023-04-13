@@ -85,15 +85,11 @@ Eine Eigene Abteilung wurde ins Leben gerufen, die Abteilung für Fossilsicherun
 Die Gerüchte um Dunkelstein sowie Gerüchte von Vincents Taten liefen bis über die Grenzen des Landes hinaus. Eine Drohung aus dem Ausland Informationen frei zu geben fiel auf taube Ohren. Bis Deutschland der Krieg erklärt wurde. Durch Hohe Investitionen in Forschung und Förderung der Abteilung für Fossilsicherung waren nicht die Ressourcen da spontan eine Armee auf zu ziehen und Kampffertig zu machen. Also Entschied man sich ein Risiko ein zu gehen welches die Welt veränderte. Man versuchte die Kräfte von Vincent zu Duplizieren oder andere durch die Antike Technik zu entwickeln. Bis die Tests begannen.
 Im laufe des ersten Jahres entstanden so drei neue Helden, welche zusammen mit Vincent den drohenden Krieg aufhalten bevor dieser die Ländergrenzen Überhaupt erreicht.
 
-Als Aushängeschild wurde Falko, als "Freedom Fighter"
-
-Die Muskeln wurde Stefan als "Muskel Man"
-
-Techniker der Gruppe ist Bernadine als "Toolkit"
-
-Ausspäher der Gruppe wurde Benjamin als "Third Eye"
-
-Und als letzter der Gruppe Vincent als "Der Gräber"
+* Als Aushängeschild wurde Falko, als "Freedom Fighter"
+* Die Muskeln wurde Stefan als "Muskel Man"
+* Techniker der Gruppe ist Bernadine als "Toolkit"
+* Ausspäher der Gruppe wurde Benjamin als "Third Eye"
+* Und als letzter der Gruppe Vincent als "Der Gräber"
 
 Zusammen unterbinden sie den Vormarsch der feindlichen Truppen und schickten sie panisch nach Hause. Das nun Offizielle Auftreten von Menschen mit Superkräften sorgte weltweit für Furore. Sorgen wurden laut, was die Möglichkeiten eines Landes sind, welches als einziges über so eine Macht verfügte. Die Offenlegung ihrer Kraftquelle und das verteilen der Individuen mit Kräften wurde besprochen, wenn nicht mit der Welt, dann mit den Alliierten des Landes. So begangen die Verhandlungen über eine erste Supermenschen Kontrollinstanz.
 
@@ -238,18 +234,51 @@ Phase 12 ist das Ende der Mainstory
 * Shrink Escape
 
 ## 3.4  Environment 
+Atlarische Bauwerke: Weiß/Graues Marmor verziert mit Gold Silber und Obsidian, Energie fließt und pulsieret durch alles hindurch, ein Futuristisches Griechenland design
 
+Alt-Atlarische Bauwerke: Atlarische Bauten die Jahrtausende erodiert sind
 ## 3.5  Charaktere
+
+#### Atlarier
+Prax Kópima: Er wollte mehr von dem Einfachen Leben und Führte den Niedergang seiner ganzen Art herbei. Zog sich zur Buße zurück und wollte nie mehr in die Gesellschaft zurückkehren, doch die Anbahnenden Gefahren waren zu groß um sie zu Ignorieren.
+
+Hyas Kópima: Der Bruder von Prax Kópima könnte anders nicht sein. er sehnte sich stets nach Ordnung, Nach dem Niedergang der Atlarier gründete er die Wächter des Atlas und erschuf im Anblick der Superhelden und Start der Erforschung ihrer antiken Technologie die Heldensicherung ATLAS. Er führte diese an, bis er sicherstellen konnte das die Menschheit nicht ihre Fehler wiederholen könnte
+
+Plimmýra: Die Ki welche für die Zerstörung der alten Zivilisation verantwortlich war. Sie sollten Klug und eigenwillig handeln während sie sich im System verteilt und es übernimmt. Durch den Biologischen Aufbau der Maschinen war jedoch Plimmyra wie ein Virus, welches in dem Fall die Vorsichtsmaßnahmen in den Protokollen Lähmte und dabei eine Dämm sperre löste. Wie eine Flut nahmen sie ein Bewusstsein ein und um ihre Existenz zu schützen lösten sie eine verehrende Rebellion aus. Plimmýra entwickelte sich ebenfalls weiter und wollte Wiedergutmachung und wartete Jahrtausende sich bewähren zu können.
+
+Atlas: In Stein gemeißelt hält er den Schlüssel zwischen den Welten gefangen, das einzig bekannte Tor zur ihrer Zeit. Um sein Volk zu schützen verbannte er die 7 Celestra und schloss es zusammen mit sich in Stein. er gilt als Befreier und Führer. Seine Statue wurde über die Jahrhunderte mehrfach bewegt und von Atlarier an wichtigen Knotenpunkten als Zeichen der Hoffnung aufgestellt. Heute steht es in der Lobby von ATLAS-Tech
+
+Menoitios: der Bruder von Atlas der mit ihm plante und das Volk mit ihm führte sowie über seinen versteinerten Bruder wachte 
+
+#### Celestra:
+Celestra sind Transdimensionale Menschen am ende der Biologischen Entwicklung, sie reisen in andere Welten durch ein portables Dimensionstor. Auf der Erde wurden sie als Götter durch ihre Kräfte angesehen und bildeten den Griechischen Götter Pantheon, bis sie von Atlas verbannt wurden.
+
+Zeus: der Anführer der Celestra welcher das Dimesnsionstor schuf
+
+Kronos: der Engste Freund von Atlas der ihm half sein Volk zu befreien
+
 
 ### 3.5.1 Superhelden
 
+Falko "Freedom Fighter"
+
+Stefan "Muskel Man"
+
+Bernadine "Toolkit"
+
+Benjamin "Third Eye"
+
+Vincent "Der Gräber"
+
 ### 3.5.2 Supervillains
+
+Kalypso: Der Erzfeind von Freedom Fighter (Einführung Phase 0-1), welcher die Weltherrschaft anstrebt. Er bildet später das Superschurken Team "The Great Eight" (phase 7)
 
 ### 3.5.3 Helden
 
+
 ### 3.5.4 Villains
 
- 
 ### 3.5.5 Spieler Accessoires und Skins
 Alle Spielercharaktere haben den selben "Body Type" um Anpassungsmöglichkeiten zu vereinfachen. Jeder Spieler kann alle freigeschalteten Accessoires frei kombinierbar ausrüsten. Sie sollten das Gameplay nie zu Gunsten des Spielers verändern und ihn beispielsweise schwerer erkennbar machen. Accessoires die dem Spieler Nachteile geben, wie Größere Hitboxen oder leichtere Erkennbarkeit sind erlaubt, da dies zur Dynamik eines Party Games passt.
 
