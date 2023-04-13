@@ -85,17 +85,149 @@ Eine Eigene Abteilung wurde ins Leben gerufen, die Abteilung für Fossilsicherun
 Die Gerüchte um Dunkelstein sowie Gerüchte von Vincents Taten liefen bis über die Grenzen des Landes hinaus. Eine Drohung aus dem Ausland Informationen frei zu geben fiel auf taube Ohren. Bis Deutschland der Krieg erklärt wurde. Durch Hohe Investitionen in Forschung und Förderung der Abteilung für Fossilsicherung waren nicht die Ressourcen da spontan eine Armee auf zu ziehen und Kampffertig zu machen. Also Entschied man sich ein Risiko ein zu gehen welches die Welt veränderte. Man versuchte die Kräfte von Vincent zu Duplizieren oder andere durch die Antike Technik zu entwickeln. Bis die Tests begannen.
 Im laufe des ersten Jahres entstanden so drei neue Helden, welche zusammen mit Vincent den drohenden Krieg aufhalten bevor dieser die Ländergrenzen Überhaupt erreicht.
 
-Als Aushängeschild wurde Falko, als Freedom Fighter
+Als Aushängeschild wurde Falko, als "Freedom Fighter"
+
+Die Muskeln wurde Stefan als "Muskel Man"
+
+Techniker der Gruppe ist Bernadine als "Toolkit"
+
+Ausspäher der Gruppe wurde Benjamin als "Third Eye"
+
+Und als letzter der Gruppe Vincent als "Der Gräber"
+
+Zusammen unterbinden sie den Vormarsch der feindlichen Truppen und schickten sie panisch nach Hause. Das nun Offizielle Auftreten von Menschen mit Superkräften sorgte weltweit für Furore. Sorgen wurden laut, was die Möglichkeiten eines Landes sind, welches als einziges über so eine Macht verfügte. Die Offenlegung ihrer Kraftquelle und das verteilen der Individuen mit Kräften wurde besprochen, wenn nicht mit der Welt, dann mit den Alliierten des Landes. So begangen die Verhandlungen über eine erste Supermenschen Kontrollinstanz.
+
+Diese Kettenreaktion der Ereignis kam auch nicht an den verteilten überlebenden der Atlarier vorbei, vielen von ihnen war jetzt die Zeit gekommen um ein zu greifen, bevor es zu spät ist. Die Jahrhunderte haben sie jedoch getrennt, verschiedene Gruppen verfolgten verschiedene Ziele oder ließen sich sogar nieder. Unter ihnen die Wächter des Atlas, für die nun die Zeit gekommen war ein zu greifen. Über mehrere Jahre schlichen sie sich in wichtige Führungspositionen um direkten Einfluss auf alle Entscheidungen Bezüglich Super Menschen und Forschung in die Atlarische Technologie zu kontrollieren.
+
+Direkt über Dunkelstein wurde ATLAS errichtet, eine Kontrollbasis und Quartier für Supermenschen, man baute um Atlas herum die Stadt Wellspring. Zwischen Stadt und Unterirdische Forschungsstation entstand ein verzweigtes U-Bahn und Kanalisationssystem. Auch wenn Supermenschen nun als Fakt in der Menschheitsgeschichte ankamen, hielt man die Details von den Menschen fern.
+
+Geheimhaltung bring jedoch nur bedingt viel, wenn der Rest der Welt auf einen Schaut. Mit der Zeit wurde mehr und mehr Informationen abgezweigt, Menschen bestochen und Spione eingeschleust. Bis schließlich andere Länder ebenfalls auf die antike Technologie Stießen und im geheimen erforschten.
+
+In dieser Zeit brach für die Menschheit ein Technologisches hoch an. Alles entwickelte sich rasend schnell weiter. Erkenntnisse Entwicklungen und Entdeckungen die die Menschheit voran brachten wurden nahezu alltäglich. Bis Weltweit verschiedene Supers auftauchten, alle im Schatten ihrer eigenen Anstalt, jedoch nicht alle beabsichtigt. Durch den Wilden Fortschritt kam es zu unkontrollierten Unfällen welche einige Menschen in ihrer Biologie veränderten oder alte schlummernde Atlarische Gene aktivierten. Einige von ihnen wurden in Diverse Superhelden Programme aufgenommen, andere nutzen ihre Kräfte für sich und tauchten unter.
+
+Das Zeitalter der Helden brach an.
 
 ### 3.2.2 Geschichte der Superhelden
 
+Im Jahr 2051 kam es zum ersten Großen Schlag von Superbösewichten, als Rache für die Veränderungen die sie durch fehlerhafte Nutzung von Technologie durchleben mussten. Sie griffen Reaktoren an, verletzten Menschen und behinderten die Infrastruktur. Die Helden von Atlas griffen ein um den Schaden ein zu dämmen, doch die Angriffe wiederholten sich. Bis es Im Jahre 2055 zum Tag der Spaltung kam. Zum ersten mal wurden mehrere Reaktoren nahezu zeitgleich angegriffen. im Moment in dem das erkannt wurde, war es bereits zu spät. Während die Helden welche im Osten des Landes Eingetroffen waren es gerade noch zu den nahegelegenen Reaktoren schafften, war es zu spät für sie in den Westen zu kommen und Reaktor Omega zu schützen. Vincent der Gräber, welcher sich in der Nähe über die Jahre zurückgezogen hatte wusste er muss jetzt eingreifen um den Schaden zumindest zu minimieren. Er grub eine Vertiefung unter dem Reaktor, auf das eine Versetzte Explosion in der Erde die Sprengung abdämpft, Im Anschluss grub er noch so viele Wissenschaftler und Arbeiter aus dem Reaktor, nur um am ende selbst Opfer der Detonation zu werden.
+
+Für die Geretteten war die Erleichterung nur Kurzweilig, die Explosion des Reaktors hinterließ kilometerweite Spuren, die meisten Geretteten starben, die die es nicht taten wurden mutiert. 
+
+Das Ausmaß der Zerstörung und Versagen der Helden hinterließ in der ganzen Gesellschaft spuren, auch die Nutzung ihrer Energiequellen und Technologie wurde in fragegestellt. Wie gut ist sie für die Menschheit wenn es solche schwerwiegende Folgen hat. Dieser Vorfall hatte mehrere Konsequenzen:
+* Vincent wurde als Größter und einziger echter Held anerkannt.
+* Es entstand die Anti ATLAS-Tech Bewegung welche gegen die derzeitige Technologie stellte.
+* Es wurden neue Gesetze und Vorgehensweisen für und gegen Super Menschen vorgenommen, die Einflüsse die Fehlschläge auf das Leben der Superhelden hatte erlaubte es ihnen ab jetzt ihre Identität zu verschleiern.
+* Technologie um sich gegen Supermenschen zu verteidigen wurde der Öffentlichkeit zugänglich gemacht um sich gegen Superbösewichte verteidigen zu können
+* Die Forschung an Antike Technologie wurde weltweit eingestellt, verschiedene Führungen ausgetauscht
+
+Die Führung der Atlarier von Atlas hat ihr Ziel erreicht, nachdem die Technologie drohte außer Kontrolle zu raten, inszenierten sie Angriffe auf die Reaktoren, um alle Menschen zu zeigen wie potentiell gefährlich ihre Technologie geworden ist. Alle wanden sich gegen die Technologie und deren Forscher. Sie konnten sich in andere Positionen zurückziehen und warteten ob sie erneut eingreifen müssten.
+
+Die Helden von Atlas zogen sich ebenfalls zurück und wurden ausgetauscht.
+Inmitten dieser Zeit der Veränderung nutzten verschiedene Personen das Chaos um Macht zu erlangen. Immer mehr Superbösewichte und ihre Gruppierungen entstanden und trafen mit den Superhelden aufeinander. Viele Nemesis bildeten sich durch persönliche Vendetta unter diesen aufeinandertreffen.  Bald hatte jeder Superheld eine Geschichte mit einem Erzfeind. Zwar gab es noch einige wenige Superhelden Gruppen aber viele arbeiteten unabhängig voneinander und im eigenen ermessen, durch das Gesetz zum Schutz der Identität waren diese ich kaum nachverfolgbar, so entstandene Schäden blieben meist bei normalen Bürgern hängen.
+
 ### 3.2.3 Das Auftreten der Helden
+2098 hatten viele Bürger genug, Superhelden versuchten zu helfen verursachten jedoch nur Schäden. Andere eiferten ihren Helden nach, sie wollten sein wie sie. Ein Kämpfer der Gerechtigkeit. Durch die Möglichkeiten die ihnen die Technik boten entstand eine Bewegung die sich verselbstständigte.
+
+Helden, normale Menschen in Verkleidung versuchten sich selbst an der Ausübung von Gerechtigkeit. Es startete als etwas Positives, der Hilfe bei Leuten die durch Supers zu Schäden kamen, Eingriff bei Kleinkriminalität oder Hilfe in der Nachbarschaft. Jedoch schlägt immer jemand über die Strenge, die Helden gingen weiter und testeten Grenzen. Wenn keine Gesetzliche Instanz da ist und alles im Ermäßen der Helden liegt, wer setzt dann die Grenzen wenn nicht die Helden selbst. Was die Korrekte Bestrafung für welchen Gesetzes Bruch war lag im eigenem ermessen. Verantwortung mit der nicht jeder umgehen kann.
+
+Selbstjustiz und Egozentrik führten zum Fall der Helden, sie wurden gemieden und gefürchtet, sie sahen sich als unantastbare Instanz die für wahres Recht und Ordnung sorgte. Und Superhelden konnten nichts dagegen machen. Bürger, andere Helden die nur versuchten positives in der Welt zu bewirken an zu greifen hätte zu neuen Aufständen geführt, neue Diskussionen was Wahres recht ist und wer die Macht eines Helden tragen sollten.
+
+Also sollten sich die Superhelden zurückhalten und die Gute Miene spielen, die Helden werden Offiziell anerkannt, während neue Maßnahmen Getroffen werden
 
 ### 3.2.4 Die gegeninitiative der Villains
+Jeder Superheld hatte irgendwann einen Nemesis, Erzfeind, Superschurken den er seinen Rivalen nennen konnte. Etwas was man sich im Kampf gegen die ungerechten Helden zum Vorteil machen konnte. 
+
+Landesvertreter auf der Ganzen Weld trafen sich um ein neues Bündnis zu erschaffen, eine Untergrund Organisation mit dem Namen Villanous Inc.
+Hier wurden Agenten ausgebildet um die Ränge der Helden zu unterwandern, Informationen zu beschaffen und sie aus dem Verkehr zu ziehen. Ist die Bedrohung der Helden durch die Bösewichte erledigt, wäre es ein leichtes vor zu spielen das die Superhelden diesen Ring zerschlagen.
+
+Angestiftet war diese Gründung durch das Eingreifen von Plimmýra welches nach dem Tag der Spaltung aus seinem Schlaf durch die Entladung des Reaktors geweckt wurde. Nachdem es die Geschichte der Menschheit herunterlied und aktuelle Ereignisse analysierte kam es nach Berechnungen zum Schluss, das Helden durch ihr eingreifen einen Kataklysmus auslösen der dazu führt das sie an der Spitze der Menschheit stehen, über die Atlarier erfahren und in ihre Fußstapfen zu treten nur um die Erde dabei komplett zu vernichten.
+
+Er spaltete sich in drei teile, Reue: Hesper, Verbrechen: Perid und Gutmachung: Den. Hesper hat Villanous Inc. Mit gegründet, Perid Überwacht die Straßen und Den sucht zugriff auf alte Technologie im versuch den Zugriff zu sperren.
+
+So unterwandern Villains nun die Helden um wieder für Sicherheit zu sorgen.
 
 ### 3.2.5 Aktueller stand
+Ein Weiterer Tag/Abend in Leben der Helden, das Team ist versammelt, der Streifzug beginnt. Die Nachricht das Bösewichte unterwegs sind hat sie erreicht, das sie sich unter ihnen ist nur ein Gerücht.
+
+Es ist das Jahr 2100 und die Villains Inc. starten ihren Zug. Während Helden an die unterschiedlichsten Standorte gehen und nach recht und Ordnung schauen, warten auf den richtigen Moment zuzuschlagen.
+
+Superhelden versuchen unterdessen die wahre Gefahr von Superschurken entgegen zu treten und als mediales Vorbild zu dienen, Es bestehen weiterhin Helden Teams, jedoch verteilen sie sich über Bereich von Gesetzeshüter, Bodyguards von Industry und Gruppen. Jedoch auch als Einzelpersonen die auch unabhängig für sich oder Honorar arbeiten.
+
+Supervillains verfolgen ihre eigenen Ziele und Ignorieren Villain inc.
+
+Villain inc. wird von verschiedenen Instituten und Regierungen unterstützt und gefördert. Hat aber auch unabhängige Vertreter verteilt auf der Welt.
+
+Atlarier sind nach allem tiefer gespalten den je, es gibt kaum noch Zusammenschlüsse, viele handeln im eigenem ermäßen um frieden zu wahren
 
 ### 3.2.6 Dinge die Passieren sollen 
+
+Phase 0 Heros VS Villains
+
+Die Lore wird über Marketing vorbereitet man Lernt die Welt der Superhelden kennen und die aktuelle Situation der Unruhestiftenden Helden.
+Die Villains werden im Ankündigungstrailer unter der Motivation die Helden zu stoppen enthüllt.
+
+Im fertigen Spiel lernt man über Item und Map beschreibungen über einige Superhelden und deren dynamik, über die Geschichte der Helden und deutet Villain Inc so wie hinweise zu Plimmýra/Hesper an.
+
+Die Maps Secrets geben Hinweise auf die Erste Erweiterung
+
+Phase X Zerreisprobe
+
+Diese Phase wird zwischen geworfen und führt Lizenzen so wie Cross Over ein.
+Ein Supervillain möchte den Omega Reaktor für sich nutzen. Eine Gruppe von Helden bekam davon mit und schwärmte aus, die Warnung der Villains aus ihrer mitte versuchten Villain Inc. zu warnen auf das Superhelden entsendet werden. Die Helden griffen jedoch voreillig ein und funkten mit der Energieverbindung des Reaktors. Es kam zum Riss zwischen den Welten, durch welchen Charaktere für Crossover eintreten.
+
+Phase 1 Superstarke Unterstützung
+
+Der Superheld wird eingeführt, die Lore um die Supers wird fortgesetzt, Supervillain wird angeteased, mehr lore drops über uralte metalle und gespräche über die Herkunft der Helden und Technik
+
+Phase 2 Enttarnt
+
+Die Villains wurden enttarnt, Helden erfahren von der unterwanderung, mehr Infos über villain Inc und Hesper
+
+Phase 3 Into the HQ
+
+Supervillains Starten einen Angriff auf das Atlas HQ, maps sind über komplett wellspring und dem HQ verteilt. viel Lore zu Atlas erste genaue Hinweise zu einer Antiken Zivilisation
+
+Phase 4 Back to Square 1
+
+Man geht unter die Kanalisation und findet Infos über die Herkunft der Helden herraus, Vincent kehrt zurück und richtet das Augenmerk auf Griechenland
+
+Phase 5 
+
+Futuristisches Antikes Griechenland Superbösewichte sorgen für Erdbeben und wechselnde Wasserspiegel. man findet über map lore heraus das sie Atlarier sind und etwas suchen. Re narration von atlas
+
+Phase 6 Ancient Evil
+
+das Erdbeben weckt eine Maschinelle Bedrohung Überreste von Plimmýra/Hespers roboter armee greift an, Maschienen tauchen als easter eggs steigend auf mehr mapps auf neue mapps sind sehr maschinell ancient evil cyberpunk angehaucht, mehr Backstory zu Plimmyra und der Antiken Gesellschaft
+
+Phase 7 Worldfall
+
+Bekannte Superschurken schließen sich zusammen und nutzen die Antike Technologie um die Weltherschaft zu holen.
+Narration ist die zusammenarbeit von Helden und Villains sowie die Rückkehr von Prax Kópima
+
+Phase 8 The city of the Depht
+
+Atlantis, die Letzte Stadt steigt aus dem Meer, die letzte Atlarier Stadt die nicht zerstört wurde, all out war story, Helden und Villains versuchen Helden dabei zu unterstützen das Supervillains und Atlarier sowie eine neue Bedrohung die Stadt nicht für sich halten können. Lore deutet den Olymp und Götter und atlas an
+
+Phase 9 Return of the Gods
+
+Celestra steigen auf die Erde Hinab, uralte mächtige Menschen die vor den Atlarier über die welt herrschten, Atlarische technologie schien 100.000 Jahre alt zu sein, ihre Pläne den Nutzen und die Herkunft ragt weiter weg, als die Atlarier begannen über die Weld zu wandeln waren die Celestra ihre Helden. Atlas der Damalige Führer der Atlarier freundete sich mit ihnen an, während sein Volk versklavt wurde. Er nutzte seine Freundschaft für den ersten Statsstreich und verbannte alle celestra in eine andere Welt. Sein Körper versteinerte und wurde zum Symbol für alle atlarier. Nachrichten und pläne zum Schutz und fliehen von Menschen. Lore Bits über celestra und Held-Villain Bündnisse. 
+
+Phase 10 from the Shadows
+
+Celestra unterwerfen die Welt, alle Fraktionen arbeiten zusammen um zu überleben, Maps sind im Spion und Apokalypse Setting, jeder wird zum Superheld, Atlas wird befreit, mehr lore zu celestra, weitere Atlarier treten auf
+
+Phase 11 Counterspell
+
+Gegenangriff auf celestra, maps im Olymp setting die Wahrheit über den Virus der die Atlarier wird enthüllt. Redemption für Prax Kópima und Plimmyra
+
+Phase 12 A new dawn
+
+Wiederaufbau der Gesellschaft, atlas wird neu gegründet, alle Menschen haben Superkräfte. Villain Inc. wird zu Breach Team Secure eine Sondereinheit die sich auf Infiltration und Superbekämpfung spezialisiert. Atlarier bekommen eine Politische sondern rolle zur Beratung, Die Reste von Plimmyra werden wiederhergestellt und kontrollieren wie sich Technick entwickelt und sichert diese ab
+
+Phase 13 Another Night
+
+Die neuesten Eskapaden der Charaktere, Wird ausgebaut ab Phase 7.
+Phase 12 ist das Ende der Mainstory
 
 ## 3.3  World
 
