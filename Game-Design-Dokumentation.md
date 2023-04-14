@@ -162,7 +162,7 @@ Phase 0 Heros VS Villains
 Die Lore wird über Marketing vorbereitet man Lernt die Welt der Superhelden kennen und die aktuelle Situation der Unruhestiftenden Helden.
 Die Villains werden im Ankündigungstrailer unter der Motivation die Helden zu stoppen enthüllt.
 
-Im fertigen Spiel lernt man über Item und Map beschreibungen über einige Superhelden und deren dynamik, über die Geschichte der Helden und deutet Villain Inc so wie hinweise zu Plimmýra/Hesper an.
+Im fertigen Spiel lernt man über Item und Map Beschreibungen über einige Superhelden und deren dynamik, über die Geschichte der Helden und deutet Villain Inc so wie hinweise zu Plimmýra/Hesper/Seraph an.
 
 Die Maps Secrets geben Hinweise auf die Erste Erweiterung
 
@@ -257,27 +257,57 @@ Zeus: der Anführer der Celestra welcher das Dimesnsionstor schuf
 
 Kronos: der Engste Freund von Atlas der ihm half sein Volk zu befreien
 
+Menschen:
+Bishop: Anführer von ATLAS nachdem sich die Atlarier sich zurückgezogen haben.
+
+Sereph: Die anführerin von Villain Inc. Ist ein anagram von Hesper, tarnt sich als Mensch und ist nie Persönlich zu treffen.
+
+Mei: Sereph direkt untergestellte, ist der Persönliche Kontakt und die einzige die Über Hesper bescheid weiß
+
+Organisationen:
+ATLAS: Deutsche Superhelden Basis und Hersteller von anti-super-waffen.
+
+HADES: Grichische Superhelden Basis
+
+1.STRIKE: Rivalische Superheldenbasis
+
+Villainous Inc.: Heldengegeninitiative
+
+B.O.J: Die Bringer of Justice sind eine Gruppe von Helden die eigeninitiativ handeln
+
+Humans Dawn: die Aktivisten Bewegung die sich gegen die neue Technologie stellten
+
+Super Defense: Eine Gruppe Anwälte (welche Kräfte haben) welche sich für Zivile Opfer von Super und Helden taten einsetzen aber auch diese verteidigen.
 
 ### 3.5.1 Superhelden
-
-Falko "Freedom Fighter"
-
-Stefan "Muskel Man"
-
-Bernadine "Toolkit"
-
-Benjamin "Third Eye"
-
-Vincent "Der Gräber"
+* Falko "Freedom Fighter" : Superman, wenn er deutsch wäre
+* Stefan "Muskel Man" : Dargestellt wie ein futuristischer Barbar, der mit einer Axt Kämpft
+* Bernadine "Toolkit" : Kämpft mit Maschinen die an die Antike Zivilisation angelehnt sind
+* Benjamin "Third Eye" : verfügt über astrale Projektion und kann aufklären und direkt den Geist seines Gegners angreifen
+* Vincent "Der Gräber" : seine Rüstung passt sich dem zweck an, immer im Thema eines Gräbers mit schaufeln, Bohrern und Hämmern
 
 ### 3.5.2 Supervillains
 
 Kalypso: Der Erzfeind von Freedom Fighter (Einführung Phase 0-1), welcher die Weltherrschaft anstrebt. Er bildet später das Superschurken Team "The Great Eight" (phase 7)
 
 ### 3.5.3 Helden
-
+* Tieger Tatze:
+* Monkeys Paw:
+* Big Bagman:
+* Runner Boy:
+* Candlenight:
 
 ### 3.5.4 Villains
+* Der Spieler im Tutorial
+
+* Hesper: Gründer und Leiter von Villain Inc.
+* Perid: Überwachung von Straßen nach Aktivitäten im Überwachungsraum
+* Den: Hacker Unterstützung
+* Sereph: Die anführerin von Villain Inc. Ist ein anagram von Hesper, tarnt sich als Mensch und ist nie Persönlich zu treffen.
+
+* Mei: Sereph direkt untergestellte, ist der Persönliche Kontakt und die einzige die Über Hesper bescheid weiß
+
+* Pop´s: Ehemaliger Superheld und nun Ausbilder
 
 ### 3.5.5 Spieler Accessoires und Skins
 Alle Spielercharaktere haben den selben "Body Type" um Anpassungsmöglichkeiten zu vereinfachen. Jeder Spieler kann alle freigeschalteten Accessoires frei kombinierbar ausrüsten. Sie sollten das Gameplay nie zu Gunsten des Spielers verändern und ihn beispielsweise schwerer erkennbar machen. Accessoires die dem Spieler Nachteile geben, wie Größere Hitboxen oder leichtere Erkennbarkeit sind erlaubt, da dies zur Dynamik eines Party Games passt.
