@@ -237,7 +237,10 @@ Phase 12 ist das Ende der Mainstory
 Atlarische Bauwerke: Weiß/Graues Marmor verziert mit Gold Silber und Obsidian, Energie fließt und pulsieret durch alles hindurch, ein Futuristisches Griechenland design
 
 Alt-Atlarische Bauwerke: Atlarische Bauten die Jahrtausende erodiert sind
+
 ## 3.5  Charaktere
+Charaktere sind unter Folgender Liste einzusehen: 
+https://srhk-my.sharepoint.com/:x:/g/personal/11016857_stud_hochschule-heidelberg_de/EX23DMKVo8ZEqFgumn3eUccB1giLORM7je186eMgofpKCQ?e=bEjyan
 
 #### Atlarier
 Prax Kópima: Er wollte mehr von dem Einfachen Leben und Führte den Niedergang seiner ganzen Art herbei. Zog sich zur Buße zurück und wollte nie mehr in die Gesellschaft zurückkehren, doch die Anbahnenden Gefahren waren zu groß um sie zu Ignorieren.
@@ -285,7 +288,7 @@ Kalypso: Der Erzfeind von Freedom Fighter (Einführung Phase 0-1), welcher die W
 * Monkeys Paw:
 * Big Bagman:
 * Runner Boy:
-* Candlenight:
+* Candleknight:
 
 ### 3.5.4 Villains
 * Der Spieler im Tutorial
@@ -378,19 +381,19 @@ Auf den Maps sind außerdem durch Rätsel Secrets versteckt, welche den Spielern
 
 Die Villains sind immer in Unterzahl und werde je nach Anzahl der Mitspieler mehr, die Verteilung kann durch diverse rollen beeinflusst werden. Es soltte immer auf eine 2 zu 1 Verhältnis enden. 
 Die Standart Verteilung sieht wie folgt aus:
-ab 2 Spieler: 1 Villain
-ab 6 Spieler: 2 Villains
-ab 9 Spiler: 3 Villains
-ab 12 Spieler: 4 Villains
-ab 15 Spieler: 5 Villains
-Ab 18 Spieler: 6 Villains
-Ab 21 Spieler: 7 Villains
-Ab 24 Spieler: 8 Villains
-Ab 27 Spieler: 9 Villains
-Ab 30 Spieler: 10 Villains
+* ab 2 Spieler: 1 Villain
+* ab 6 Spieler: 2 Villains
+* ab 9 Spiler: 3 Villains
+* ab 12 Spieler: 4 Villains
+* ab 15 Spieler: 5 Villains
+* Ab 18 Spieler: 6 Villains
+* Ab 21 Spieler: 7 Villains
+* Ab 24 Spieler: 8 Villains
+* Ab 27 Spieler: 9 Villains
+* Ab 30 Spieler: 10 Villains
 
-Maximale Spieler: 32
-Maximale Villain Anzahl: 10
+* Maximale Spieler: 32
+* Maximale Villain Anzahl: 10
 
 Empfohlen sind 6-9 Spieler
 Maximale ausgelegte Map Größe sind 16 Spieler
@@ -418,20 +421,21 @@ Alles Über 16 Spieler währen absolute Chaos Matches die man eventuell nicht au
 
 ## 4.4  Interaktionssystem 
 
-Der Spieler kann mit E Waffen aufheben und Türen/ Objekte aktivieren.
-Der Spieler kann Gewisse Items aufheben und Transportieren, dafür muss er die "Hände" ausrüsten und "LMB" drücken. Im anschluss kann der Spieler durch das Drücken von "RMB" den Gegenstand fallen lassen und mit "LMB" den Gegenstand werfen
-Man kann die Leiche eines Spielers mit E untersuchen und dessen Rolle und Todesursache einsehen.
-Einige Rollen können Fallen die auf der Map verteilt sind mit "E" aktivieren
+* Der Spieler kann mit E Waffen aufheben und Türen/ Objekte aktivieren.
+* Der Spieler kann Gewisse Items aufheben und Transportieren, dafür muss er die "Hände" ausrüsten und "LMB" drücken. Im anschluss kann der Spieler durch das Drücken von "RMB" den Gegenstand fallen lassen und mit "LMB" den Gegenstand werfen
+* Man kann die Leiche eines Spielers mit E untersuchen und dessen Rolle und Todesursache einsehen.
+* Einige Rollen können Fallen die auf der Map verteilt sind mit "E" aktivieren.
 
 ## 4.5  Kampfsystem 
 
-Die Spieler kämpfen wie in einem "Map Controll" basiertem Shooter gegeneinander.
-Das Gunplay ist aus der Egoperspektive, kann aber durch die ausgewählte Waffe auch verändert werden.
-Waffen haben ein Magazin und müssen nachgeladen werden.
-Es gibt auch Nahkampfwaffen, eine ist als Standart immer ausgerüstet und hat für alle Spieler die selben Eigenschaften
-Man kann mit dem "RMB" bei ausgerüsteter Nahkampfwaffe Spieler Schubsen
+* Die Spieler kämpfen wie in einem "Map Controll" basiertem Shooter gegeneinander.
+* Das Gunplay ist aus der Egoperspektive, kann aber durch die ausgewählte Waffe auch verändert werden.
+* Waffen haben ein Magazin und müssen nachgeladen werden.
+* Es gibt auch Nahkampfwaffen, eine ist als Standart immer ausgerüstet und hat für alle Spieler die selben Eigenschaften
+* Man kann mit dem "RMB" bei ausgerüsteter Nahkampfwaffe Spieler Schubsen
 
 Die details zu den Waffen und deren Eigenschaften sind unter dieser Excel Tabelle zu finden:
+https://srhk-my.sharepoint.com/:x:/g/personal/11016857_stud_hochschule-heidelberg_de/Ee2O7m1xZptKp0dRD5vuhD4BhxI7zP_dfwI8Xl0wVU3A1Q?e=IpSGsT
 
 ## 4.6  Slots
 
@@ -513,11 +517,8 @@ Sind unter folgender Excel einzusehen:
 Gadget Kategorien:
 
 * Powerwaffen: Starke Waffen mit viel Feuerkraft oder ähnlichen Eigenschaften wie hohe Feuerrate, Sprengschaden, etc...
-
 * Fortbewegung: Werkzeuge zur Fortbewegung wie Teleportation, Greifhaken, etc...
-
 * Gadget: Tools welche anderweitig Funktionen haben wie Unsichtbarkeit, Skin tausch, etc...
-
 * Buffs: Powerups für mehr Schaden, Geschwindigkeit, etc...
 
 ## 4.9-2 Fallen 
