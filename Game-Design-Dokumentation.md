@@ -230,13 +230,38 @@ Phase 12 ist das Ende der Mainstory
 ### 3.3.1 Maps 
 
 * Supervillain Hideout
+Das Versteck von Crossword. Ein Superschurken Versteck vollgesteckt mit Gadgets und Ausrüstung
+* Secret in einen Hauptraum mit Bildschirmen, Schaltern sind auf der Schaltfläche 6 dunklen Lichtern und ein Lehres Fach darunter aus dem Funken kommen. Findet man die Batterie die Random in der Map Spawnt und setzt sie ein, werden die 6 Lichter Rot. aktiviert man die Schalter in der richtigen reihenfolge oder alle 6 gleichzeitig. Aktiviert sich der Fahrstuhl im Spawn Bereich. Im Aufzug kann ein Spieler mit der Villain Rolle diesen Aktivieren. Der Aufzug schließt sich und Fährt nach oben. Man findet einen geheim raum mit vielen kreuzwort rätseln und Zeitungsartikeln über Crossword. Verteilt im Raum aber auch Lore fetzen über dinge die Crossword heraus fand und Artikel die er an einer Pinwand sammelte.
+Spawn Berrich: Eine Aufzuglobby mit verschiedenen aufhebbaren Waffen an den Wänden.
+Hauptraum: Ein Überwachungsraum mit diversen Bildschirmen und Schaltflächen
+Reaktorraum: Map Ziel der Helden, sie wollen den Reaktor sprengen
+Garage: Eine größere Halle in der Fahrzeuge normalerweise gehalten werden
+Die Kammer: hier werden Erfindungen getestet, unter anderem ein Schrumpfstrahl, der ebenfalls als Falle dient
+
 
 * Shrink Escape
+Die Kammer von Crosswords Villain Map, in einem Szenario in der der Schrumpfstrahler explodierte und die Spieler schrumpft.
+Sie sind nun auf zwei der Räume beschränkt und auf die Größe der Spieler angepasst für gameplay, die aneinander liegen.
+Map Ziel: den Strahl reparieren
 
 ## 3.4  Environment 
 Atlarische Bauwerke: Weiß/Graues Marmor verziert mit Gold Silber und Obsidian, Energie fließt und pulsieret durch alles hindurch, ein Futuristisches Griechenland design
 
-Alt-Atlarische Bauwerke: Atlarische Bauten die Jahrtausende erodiert sind
+Alt-Atlarische Bauwerke: Atlarische Bauten die Jahrtausende erodiert sind, Gestein und Geröll gehen in das Metall über oder vergraben alles antike
+
+Villain Inc. Bauten: Rot Schwarze Farbpalette, Industriell mit leichtem Futuristischen touch (Valorant)
+
+Menschliche Bauwerke: Leicht Futuristisch Cleaner Stil. Ansatz von Utopie
+
+Abwasser: Klassisches Kanalisation System.
+
+Superhelden/Villain Basen: Vollgestopft mit Anspielungen und Ausrüstung, sehr cleaner und sauberer Stil
+
+Helden Gebiete/Basen: urban und dreckig, sehr notgedrungen aufgebaut
+
+Großstadt: Neon Futurepunk skyline und anzeige aber auch altmodischer Betong oder Baustellen
+
+Dorf: Hölzern bis Betong lastig
 
 ## 3.5  Charaktere
 Charaktere sind unter Folgender Liste einzusehen: 
