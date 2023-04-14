@@ -252,32 +252,22 @@ Menoitios: der Bruder von Atlas der mit ihm plante und das Volk mit ihm führte 
 
 #### Celestra:
 Celestra sind Transdimensionale Menschen am ende der Biologischen Entwicklung, sie reisen in andere Welten durch ein portables Dimensionstor. Auf der Erde wurden sie als Götter durch ihre Kräfte angesehen und bildeten den Griechischen Götter Pantheon, bis sie von Atlas verbannt wurden.
-
-Zeus: der Anführer der Celestra welcher das Dimesnsionstor schuf
-
-Kronos: der Engste Freund von Atlas der ihm half sein Volk zu befreien
+* Zeus: der Anführer der Celestra welcher das Dimesnsionstor schuf
+* Kronos: der Engste Freund von Atlas der ihm half sein Volk zu befreien
 
 Menschen:
-Bishop: Anführer von ATLAS nachdem sich die Atlarier sich zurückgezogen haben.
-
-Sereph: Die anführerin von Villain Inc. Ist ein anagram von Hesper, tarnt sich als Mensch und ist nie Persönlich zu treffen.
-
-Mei: Sereph direkt untergestellte, ist der Persönliche Kontakt und die einzige die Über Hesper bescheid weiß
+* Bishop: Anführer von ATLAS nachdem sich die Atlarier sich zurückgezogen haben.
+* Sereph: Die anführerin von Villain Inc. Ist ein anagram von Hesper, tarnt sich als Mensch und ist nie Persönlich zu treffen.
+* Mei: Sereph direkt untergestellte, ist der Persönliche Kontakt und die einzige die Über Hesper bescheid weiß
 
 Organisationen:
-ATLAS: Deutsche Superhelden Basis und Hersteller von anti-super-waffen.
-
-HADES: Grichische Superhelden Basis
-
-1.STRIKE: Rivalische Superheldenbasis
-
-Villainous Inc.: Heldengegeninitiative
-
-B.O.J: Die Bringer of Justice sind eine Gruppe von Helden die eigeninitiativ handeln
-
-Humans Dawn: die Aktivisten Bewegung die sich gegen die neue Technologie stellten
-
-Super Defense: Eine Gruppe Anwälte (welche Kräfte haben) welche sich für Zivile Opfer von Super und Helden taten einsetzen aber auch diese verteidigen.
+* ATLAS: Deutsche Superhelden Basis und Hersteller von anti-super-waffen.
+* HADES: Griechische Superhelden Basis
+* 1.STRIKE: Rivalische Superheldenbasis
+* Villainous Inc.: Heldengegeninitiative
+* B.O.J: Die Bringer of Justice sind eine Gruppe von Helden die eigeninitiativ handeln
+* Humans Dawn: die Aktivisten Bewegung die sich gegen die neue Technologie stellten
+* Super Defense: Eine Gruppe Anwälte (welche Kräfte haben) welche sich für Zivile Opfer von Super und Helden taten einsetzen aber auch diese verteidigen.
 
 ### 3.5.1 Superhelden
 * Falko "Freedom Fighter" : Superman, wenn er deutsch wäre
@@ -357,15 +347,12 @@ Accessoires decken Folgende Bereiche ab:
 Ziel des Spiels ist es über das andere Team zu Triumphieren
 Dies kann auf verschiedene Wege erreicht werden
 
-Ein Ziel erfüllen (Optional)
+1. Ein Ziel erfüllen (Optional)
+2. Die Andere Partei ausschalten
+3. Bis zum Rundenende (Ablaufen des Timers) überleben
+4. Der Timer und das Ziel erfüllen den Zweck Druck auf die Villains aufzubauen und sie dazu zu bringen zu handeln
 
-Die Andere Partei ausschalten
-
-Bis zum Rundenende (Ablaufen des Timers) überleben
-
-Der Timer und das Ziel erfüllen den Zweck Druck auf die Villains aufzubauen und sie dazu zu bringen zu handeln
-
-Das erfüllen des Zieles macht die Helden unachtsam und bietet Möglichkeiten für den Villain diese als Ablenkung zu nutzen. Abschließen bringt jedoch den Sieg und ist zu beginn der Runde Sicherer für den Spieler. Im späteren verlauf handeln Villains panischer und Spontaner wegen des Zeitdruckes, Gefährlich für die Helden, macht aber auch Villains leichter zu erkennen.
+Das erfüllen des Zieles macht die Helden unachtsam und bietet Möglichkeiten für den Villain diese als Ablenkung zu nutzen. Abschließen bringt jedoch den Sieg und ist zu beginn der Runde Sicherer für den Spieler. Im späteren Verlauf handeln Villains panischer und Spontaner wegen des Zeitdruckes, Gefährlich für die Helden, macht aber auch Villains leichter zu erkennen.
 
 Sind alle personen eines Teams ausgeschaltet endet die runde mit dem Sieg der/des letzten überlebenden
 
@@ -389,6 +376,25 @@ Die Spieler Spawnen Map abhängig auf zufällig festgelegten Orten oder in einem
 
 Auf den Maps sind außerdem durch Rätsel Secrets versteckt, welche den Spielern Achievements und Unlocks ermöglichen sowie Einsicht in Lore. Lore kann man auch durch Item Beschreibungen erfahren.
 
+Die Villains sind immer in Unterzahl und werde je nach Anzahl der Mitspieler mehr, die Verteilung kann durch diverse rollen beeinflusst werden. Es soltte immer auf eine 2 zu 1 Verhältnis enden. 
+Die Standart Verteilung sieht wie folgt aus:
+ab 2 Spieler: 1 Villain
+ab 6 Spieler: 2 Villains
+ab 9 Spiler: 3 Villains
+ab 12 Spieler: 4 Villains
+ab 15 Spieler: 5 Villains
+Ab 18 Spieler: 6 Villains
+Ab 21 Spieler: 7 Villains
+Ab 24 Spieler: 8 Villains
+Ab 27 Spieler: 9 Villains
+Ab 30 Spieler: 10 Villains
+
+Maximale Spieler: 32
+Maximale Villain Anzahl: 10
+
+Empfohlen sind 6-9 Spieler
+Maximale ausgelegte Map Größe sind 16 Spieler
+Alles Über 16 Spieler währen absolute Chaos Matches die man eventuell nicht ausschließen sollte, da diese durchaus unterhaltsam sein könnten aber auch balancing benötigen würden
 ## 4.3  Mechaniken 
 
 ### 4.3.1 Phasen
@@ -400,7 +406,15 @@ Auf den Maps sind außerdem durch Rätsel Secrets versteckt, welche den Spielern
 * Endphase: Es wird im Endscreen für 5 Sekunden gezeigt welches Team gewonnen hat, im Anschluss wird das Leaderboard und dessen Veränderungen für 10 Sekunden gezeigt angezeigt. Im Anschluss geht es zurück zur Vorbereitungsphase.
 
 * Spielende: Nach 5 Runden wird im Anschluss zum Endscreen die Platzierung der besten 3 Spielern mit ihren Charakteren gezeigt und das Spiel geht zurück zum Hauptmenü.
-Spieler-Mechaniken:
+
+### 4.3.2 Spieler-Mechaniken:
+
+* Voice Chat: Spieler Können in der nähe miteinander Kommunizieren
+* Villain Chat: Wenn Aktiv können Villains über weite Entfernungen Kommunizieren
+* Gadgets: Gewisse Charaktere können über einem Shop Vorteile während des Spieles erkaufen. Der Shop wird wie ein Overlay transparent über das Bild gelegt und mit dem rechten Stick navigiert. Bestätigen (LMB/RT) wird zum auswählen benutzt und zurück (RMB/B oder Circle) um das Menü/Untermenü zu verlassen. Während der Shop offen ist, wird der Stick zur Navigation darin benutzt, der Spieler kann also nur Laufen und Springen ohne sich um sehen zu können. So soll er unauffällig in der nähe von Spielern Einkaufen können ohne stehen bleiben zu müssen.
+* Interagieren: Die Spieler können Leichen untersuchen und mit der Welt interagieren
+* Actionfield: Je nach Map können die Spieler an bestimmten stellen Moves zur Navigation an vorherbestimmten Feldern durchführen
+* Fallen: Auf den Maps sind Fallen die von Villains genutzt werden können.
 
 ## 4.4  Interaktionssystem 
 
