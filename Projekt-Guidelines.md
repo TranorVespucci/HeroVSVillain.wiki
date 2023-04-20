@@ -4,6 +4,8 @@
 
 Das untere Ordnerstrukturdiagramm ist zur Orientierung gedacht und entspricht nicht der genauen Ordnerstruktur des Projekts, da weitere Unterteilungen innerhalb bestimmter Ordner erstellt werden können.
 
+_**Die Namen und Sprache der Ordner und Dateien sollen auf Englisch sein!**_
+
 Zur Erstellung weiterer Ordner sollen folgende Konventionen eingehalten werden:
 
 * Ordnernamen sollen mit jedem Wort wieder mit einem großen Buchstaben anfangen.
@@ -12,8 +14,7 @@ Zur Erstellung weiterer Ordner sollen folgende Konventionen eingehalten werden:
 
 **Ordnerstrukturdiagramm:**
 
-![213740971-f281f806-bf61-4bcf-aca9-c8ddef01d5c2](https://user-images.githubusercontent.com/98488787/230045910-91334d64-9800-4f31-acd6-15dadee915d1.png)
-
+![Unreal_Content_Structure](https://user-images.githubusercontent.com/98488787/233375752-8cc1af22-cc0a-4e20-a144-21f0f23374b2.png)
 
 ## 1.2. Namensgebung der Projektdateien
 
